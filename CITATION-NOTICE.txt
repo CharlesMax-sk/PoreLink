@@ -1,0 +1,12 @@
+PoreLink 0.5.1 | powered by HOLE 2.2.005
+
+Ma C. PoreLink: Interactive pore analysis and structural visualisation powered by HOLE. Version 0.5.1 [computer software]. Zenodo.
+https://doi.org/10.5281/zenodo.25474633
+https://github.com/CharlesMax-sk/PoreLink
+
+For HOLE, please consider citing Smart OS, Goodfellow JM and Wallace BA (1993),
+https://doi.org/10.1016/S0006-3495(93)81293-1
+and Smart OS et al. (1996), https://doi.org/10.1016/S0263-7855(97)00009-X
+Molecular graphics use 3Dmol.js, https://doi.org/10.1093/bioinformatics/btu829
+
+Citation is voluntary. 欢迎分别引用 PoreLink 和 HOLE 原作，引用自愿。

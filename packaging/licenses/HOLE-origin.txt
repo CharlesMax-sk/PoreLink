@@ -1,0 +1,32 @@
+HOLE 2.2.005 (7 August 2016)
+Copyright 1993–2005 Oliver Smart
+Copyright 2014–2015 SmartSci Limited
+Copyright 2016 Oliver Smart
+
+Homepage and Linux reference distribution
+https://www.holeprogram.org/
+
+Source linked from that homepage
+https://github.com/osmart/hole2/tree/ba82cfcea8782ce59f68804ef6914582290a9b30
+Release tag v2.2.005
+
+The upstream HOLE code is distributed under the Apache License, Version 2.0.
+See HOLE-Apache-2.0.txt. The example 1grm_single.pdb and simple.rad were
+copied byte for byte from the HOLE Linux distribution. Original structure
+1GRM is credited in the bundled PDB file.
+
+The companion 1grm_single.cif is a local conversion of this single-model
+PDB made with Gemmi 0.7.5 as a file-format example. The original atom records
+through column 66 were used to exclude legacy line numbers. This example
+is separate from the current multi-model 1GRM entry at the Protein Data Bank.
+Gemmi is a development tool and is not shipped or required at runtime.
+
+This independently prepared Windows build keeps the upstream Fortran
+calculation routines unchanged. It links a platform adapter for the local
+date command used by GSEED. Version-banner generation uses a build helper.
+The Windows interface, batch runner and plots were added by this project.
+The command-line engine is intended for one PDB per working directory
+with short relative filenames. Other Unix shell commands are unsupported.
+
+See the HOLE output for the original authors' citation request. The Windows
+package is not endorsed or distributed by the authors of HOLE.

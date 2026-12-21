@@ -1,0 +1,753 @@
+{
+  "library": "GCC libquadmath 16.2.0",
+  "upstream": "https://gcc.gnu.org/pub/gcc/releases/gcc-16.2.0/gcc-16.2.0.tar.xz",
+  "upstream_sha512": "c51c30ca7422d0cbecf504b2e0f33c3aca31e0f90a76b65217f465163fa6fa17b3f5de39e145c47e5bab90ac0ce7fff3b03c8d553ae36e01faaea5a50f8648d1",
+  "source_sha256": "4a9071b04e9a50efb57bba400621743d92eebdda48000e1ad153150481c9a665",
+  "source_count": 346,
+  "extra_headers": [
+    "libgcc/soft-fp/op-1.h",
+    "libgcc/soft-fp/op-2.h",
+    "libgcc/soft-fp/op-4.h",
+    "libgcc/soft-fp/op-8.h",
+    "libgcc/soft-fp/op-common.h",
+    "libgcc/soft-fp/quad.h",
+    "libgcc/soft-fp/soft-fp.h"
+  ],
+  "target": "x86_64-w64-mingw32",
+  "original_archive": "6ac153046b97cdf00bf2a77e25bc29bf1630bc12cd398188239bb4e86b0999cf",
+  "rebuilt_archive": "319a0d9c56838523271132d113768334e8d86994116ba960093ebb7c777886e3",
+  "config_sha256": "3f356877e468a4c490a786bb54f8d1ef514a178c09e2b102d2fb31e437d05148",
+  "objects": [
+    {
+      "object": "x2y2m1q.o",
+      "source": "math/x2y2m1q.c",
+      "sha256": "f0a801ff9be33b9b7ef82d50d3812ac7b9438f602be31b19eda987072a87f7fe",
+      "linked": false
+    },
+    {
+      "object": "acoshq.o",
+      "source": "math/acoshq.c",
+      "sha256": "fdc948f85eacc2078bd79ea6a0c6fc672c5e682d140c5c9009976034cdcc8649",
+      "linked": false
+    },
+    {
+      "object": "fmodq.o",
+      "source": "math/fmodq.c",
+      "sha256": "88037efc031ac2bc8019cde5077b4ab0cf6e285fd03530c753f83fb27539ee2c",
+      "linked": false
+    },
+    {
+      "object": "acosq.o",
+      "source": "math/acosq.c",
+      "sha256": "943fb851d69e5a52088b7c01fc3fdfc5bc2ce5e6a4a50a1f685c328e6f0172d8",
+      "linked": false
+    },
+    {
+      "object": "frexpq.o",
+      "source": "math/frexpq.c",
+      "sha256": "54b3257387ba792304d51c7c087f419f10804a66cfd8272f69a63245331a669a",
+      "linked": false
+    },
+    {
+      "object": "rem_pio2q.o",
+      "source": "math/rem_pio2q.c",
+      "sha256": "89a13b042928ce8518fdd1c04d65751cdf95fdde393ba0cdb1cc9420a510c246",
+      "linked": false
+    },
+    {
+      "object": "asinhq.o",
+      "source": "math/asinhq.c",
+      "sha256": "b69b5a9a1cb362bf481e84bc9ea760dd4a4cb724fac41a5f4b022463609c5349",
+      "linked": false
+    },
+    {
+      "object": "hypotq.o",
+      "source": "math/hypotq.c",
+      "sha256": "26629b95399278731b7ec57d3d7b23aab6065e10b7024cfa3b6ba475f9144159",
+      "linked": false
+    },
+    {
+      "object": "remainderq.o",
+      "source": "math/remainderq.c",
+      "sha256": "6cabce06f82ebf907b9efc3ea8dd7e390ffe0880893d2ff162b2365ea05b0172",
+      "linked": false
+    },
+    {
+      "object": "asinq.o",
+      "source": "math/asinq.c",
+      "sha256": "26edcaabad7735df5357412bae680ef0eb3e295e693bf427c5848d2a6593c2a4",
+      "linked": false
+    },
+    {
+      "object": "rintq.o",
+      "source": "math/rintq.c",
+      "sha256": "052b15a70453c55e02a9dff372122626705f8680813a7d932782080351f855c0",
+      "linked": false
+    },
+    {
+      "object": "atan2q.o",
+      "source": "math/atan2q.c",
+      "sha256": "18e323e295d62b8c29bfef64c81b4e330194e428db8d66f63d0968e6edfb482a",
+      "linked": false
+    },
+    {
+      "object": "isinfq.o",
+      "source": "math/isinfq.c",
+      "sha256": "5bd420937ab63a4d90e5a603f3267aeb03d483ab8e079b4fb14505500f3f30aa",
+      "linked": true
+    },
+    {
+      "object": "roundq.o",
+      "source": "math/roundq.c",
+      "sha256": "b9737a140484b479f1f90f999c27512899e71aaf0406c89828b2568992174921",
+      "linked": false
+    },
+    {
+      "object": "atanhq.o",
+      "source": "math/atanhq.c",
+      "sha256": "ffe05bc43b4995122b73531e373f9e5cd68c263cc1c91b12c88dfc0202dd3405",
+      "linked": false
+    },
+    {
+      "object": "isnanq.o",
+      "source": "math/isnanq.c",
+      "sha256": "35299a52afdd36bb59d90246ceb600ebf5a1ebf9208f15c7eb3a96f675d9ae12",
+      "linked": true
+    },
+    {
+      "object": "scalblnq.o",
+      "source": "math/scalblnq.c",
+      "sha256": "67049281f81e613b9cb13e7e579c1661c153c76fd73ae8e241ba52d19bc7172c",
+      "linked": false
+    },
+    {
+      "object": "atanq.o",
+      "source": "math/atanq.c",
+      "sha256": "e32006e60f720a869489929a5d0e399543582b9332f084b6a36f6bd5cb8035d2",
+      "linked": false
+    },
+    {
+      "object": "j0q.o",
+      "source": "math/j0q.c",
+      "sha256": "a0c05c1bd84bd53671139be989befeb4ed1aed2c1b5d1d68c648faf37b16ee26",
+      "linked": false
+    },
+    {
+      "object": "scalbnq.o",
+      "source": "math/scalbnq.c",
+      "sha256": "21fc271ad07016c097d9668cc91820251dcd8b22e390de9212f840c01e973d98",
+      "linked": false
+    },
+    {
+      "object": "cbrtq.o",
+      "source": "math/cbrtq.c",
+      "sha256": "a07163ab9f442349e03ef7d9d2158c5ad0a76790a558586b01fb096b4cb8b9a1",
+      "linked": false
+    },
+    {
+      "object": "j1q.o",
+      "source": "math/j1q.c",
+      "sha256": "5b58feac922d05f5c5f3314e95b50e0198c3720c71d822664ab35ff0f0462809",
+      "linked": false
+    },
+    {
+      "object": "signbitq.o",
+      "source": "math/signbitq.c",
+      "sha256": "f34da0ba3b51fb1bb89cb961e46acee182cb33b894fa8337e80ce546f6c0be79",
+      "linked": true
+    },
+    {
+      "object": "ceilq.o",
+      "source": "math/ceilq.c",
+      "sha256": "5587e51ac755122a8b4f4633e0bddbd52c8afe1e31d24e80c74df022927432f9",
+      "linked": false
+    },
+    {
+      "object": "jnq.o",
+      "source": "math/jnq.c",
+      "sha256": "293d30fda55cec5f9805b1e6be39c4930b61aefcb2efe3d03e549db5c3dab7ac",
+      "linked": false
+    },
+    {
+      "object": "sincos_table.o",
+      "source": "math/sincos_table.c",
+      "sha256": "74147e826e2dc427f3b05afba55762fbf4935aaa38f0f384793612d82e9a9a05",
+      "linked": false
+    },
+    {
+      "object": "complex.o",
+      "source": "math/complex.c",
+      "sha256": "48ed88d5c5877e376302be4e7f7d130a7ca8f660fb68cfdbb42cff46ff5e8473",
+      "linked": false
+    },
+    {
+      "object": "ldexpq.o",
+      "source": "math/ldexpq.c",
+      "sha256": "2d0b80f5d7e0821954696adb74b937b35670ad4d2bc95374d6650b558a184836",
+      "linked": false
+    },
+    {
+      "object": "sincosq.o",
+      "source": "math/sincosq.c",
+      "sha256": "1d0127262a72334e55c03786b330c9185ed009299c15325c0e5e80b066843026",
+      "linked": false
+    },
+    {
+      "object": "copysignq.o",
+      "source": "math/copysignq.c",
+      "sha256": "4c449f02ae1847398e7691c9cc81b1b88b768d8ca513c7a51a41b08c92db304a",
+      "linked": false
+    },
+    {
+      "object": "lgammaq.o",
+      "source": "math/lgammaq.c",
+      "sha256": "dede394d630cc3464c2bf03356d1536e93107ae47681ed1f2457dfcb3c31dbb0",
+      "linked": false
+    },
+    {
+      "object": "sincosq_kernel.o",
+      "source": "math/sincosq_kernel.c",
+      "sha256": "79c0a7f003ae596db382c362b444aabb81fcccc9a806656944372326c6c58c19",
+      "linked": false
+    },
+    {
+      "object": "coshq.o",
+      "source": "math/coshq.c",
+      "sha256": "4e39c00a1cf6875ec614d81fedfc708b70591e63f12c6bad8348e5ee6440128b",
+      "linked": false
+    },
+    {
+      "object": "llroundq.o",
+      "source": "math/llroundq.c",
+      "sha256": "7d27746a68eae032626b652baa38511021adf44be846c6099d6813f85e5cda1a",
+      "linked": false
+    },
+    {
+      "object": "sinhq.o",
+      "source": "math/sinhq.c",
+      "sha256": "145a8720c1b0c82b7e94370b979778754c449d71319884cd24f5dff0bfa8b1aa",
+      "linked": false
+    },
+    {
+      "object": "cosq.o",
+      "source": "math/cosq.c",
+      "sha256": "97ef87d996c0b2e34119397cbb7ce717d10cde5741fa12661574f674179dfd1a",
+      "linked": false
+    },
+    {
+      "object": "log10q.o",
+      "source": "math/log10q.c",
+      "sha256": "919569a705e669f9c1985fef79c1c51c1ce3cdf86eb658f3177961dafb82f37b",
+      "linked": false
+    },
+    {
+      "object": "sinq.o",
+      "source": "math/sinq.c",
+      "sha256": "fbdbdee1905f9088be98d6aae48344c16ed4f7f259ccb69168ad398cb5d57053",
+      "linked": false
+    },
+    {
+      "object": "cosq_kernel.o",
+      "source": "math/cosq_kernel.c",
+      "sha256": "10c3c3ce582e08a2399e98af3201d2a08c6dcece90adfda01d195b5457e45fdd",
+      "linked": false
+    },
+    {
+      "object": "log1pq.o",
+      "source": "math/log1pq.c",
+      "sha256": "2bc4eb9eae6ab6ba4ae7e4cf2fa050fa368b22af4b392521691ced908b1c4305",
+      "linked": false
+    },
+    {
+      "object": "sinq_kernel.o",
+      "source": "math/sinq_kernel.c",
+      "sha256": "783e93d4e626133887bf963f8f443e2aafcc67e5747b074ec4e5d7210f77de2b",
+      "linked": false
+    },
+    {
+      "object": "erfq.o",
+      "source": "math/erfq.c",
+      "sha256": "61db61bd96adc3b077a8cc7ed26779486ebe14e246505fae771964f7a426ad62",
+      "linked": false
+    },
+    {
+      "object": "logq.o",
+      "source": "math/logq.c",
+      "sha256": "9731c68bdcdeeb0d6cfc77128995e5bf870d48a7ee621858041427e2d62449c1",
+      "linked": false
+    },
+    {
+      "object": "sqrtq.o",
+      "source": "math/sqrtq.c",
+      "sha256": "ac86eb60be9878aff2c2d40c4c707717570bf87252f63efca3b174cc86c9ddb8",
+      "linked": false
+    },
+    {
+      "object": "expm1q.o",
+      "source": "math/expm1q.c",
+      "sha256": "6ca2d295f68c3cede94925459a9cf9e509d096d80688dc81595a89e5b8f5f493",
+      "linked": false
+    },
+    {
+      "object": "lroundq.o",
+      "source": "math/lroundq.c",
+      "sha256": "748d8fc1adae1e4ce1bdd4b3b3438f261c8d78d16a5f52dd97d74f47670d0210",
+      "linked": false
+    },
+    {
+      "object": "tanhq.o",
+      "source": "math/tanhq.c",
+      "sha256": "d9cb57410b3b2bd82c6f2d22a6938acb8f7a8c6764d339462bdc297e53a4209e",
+      "linked": false
+    },
+    {
+      "object": "expq.o",
+      "source": "math/expq.c",
+      "sha256": "b7ae00dc98a4a57dbfeadfb99076105d9db5b725934f518c7ef825053c71f711",
+      "linked": false
+    },
+    {
+      "object": "modfq.o",
+      "source": "math/modfq.c",
+      "sha256": "626d06d7a91c4d6edb08c60b1181d8d5fcd9104e24345c2b2541dad976809821",
+      "linked": false
+    },
+    {
+      "object": "tanq.o",
+      "source": "math/tanq.c",
+      "sha256": "c74c2a80303a050964022e1b06de016af44fa6cf72e94f7127640dba2dfdc1ce",
+      "linked": false
+    },
+    {
+      "object": "fabsq.o",
+      "source": "math/fabsq.c",
+      "sha256": "05f29248f268f498d0da12633b1308bb2446449b2f0f4e1507b38025164867c7",
+      "linked": false
+    },
+    {
+      "object": "nanq.o",
+      "source": "math/nanq.c",
+      "sha256": "021aefe80c415a5baf8bd446998d56ec4c31864dca62206878545fcb573629e3",
+      "linked": false
+    },
+    {
+      "object": "tgammaq.o",
+      "source": "math/tgammaq.c",
+      "sha256": "976944dfa86c1be58e326bc1344752ab00ca344048d4ec5beb683fe923867cdd",
+      "linked": false
+    },
+    {
+      "object": "finiteq.o",
+      "source": "math/finiteq.c",
+      "sha256": "1848786adb9c91a34548ccbe571cdb3bc0473ad9fa4694b7141b7b017f0f57c3",
+      "linked": false
+    },
+    {
+      "object": "nextafterq.o",
+      "source": "math/nextafterq.c",
+      "sha256": "1533795080ec3c354d357bfbec046b43d2cc07a65504172d6f52303a13d1c540",
+      "linked": false
+    },
+    {
+      "object": "truncq.o",
+      "source": "math/truncq.c",
+      "sha256": "cec1e02fd8b31d2926b3e08aeb4b40a99ce3f08174c9ad806655e5452cc4626f",
+      "linked": false
+    },
+    {
+      "object": "floorq.o",
+      "source": "math/floorq.c",
+      "sha256": "0df53d35723ba6e4dde70fd2422398850c8d02d9005cd8b60d72f77c99615bb1",
+      "linked": false
+    },
+    {
+      "object": "powq.o",
+      "source": "math/powq.c",
+      "sha256": "440c142c85a8dbf2cb2105c82aaf4dae14b606c4f0c9354d08d462516c367398",
+      "linked": false
+    },
+    {
+      "object": "fmaq.o",
+      "source": "math/fmaq.c",
+      "sha256": "469025c4670eacbeacca1fc2a8eac9d6f140e869af8fd83e6b594cbb35a2926b",
+      "linked": false
+    },
+    {
+      "object": "logbq.o",
+      "source": "math/logbq.c",
+      "sha256": "68048951bb8ee72d150522be79ff5438749100ad9b368248630ee60b7b2314e9",
+      "linked": false
+    },
+    {
+      "object": "exp2q.o",
+      "source": "math/exp2q.c",
+      "sha256": "f3adf2f4bee7f091490d96e3c02451c8ff271366b48dbd3590ab3d79a1a1da59",
+      "linked": false
+    },
+    {
+      "object": "issignalingq.o",
+      "source": "math/issignalingq.c",
+      "sha256": "edadd9456b480b9189bd543f4a4eefb08597f2a27c53493b301dd5eb7a719b0e",
+      "linked": false
+    },
+    {
+      "object": "lgammaq_neg.o",
+      "source": "math/lgammaq_neg.c",
+      "sha256": "cca69221860a1e5b16d28e84da8bd6f0b3c5a09efe40d685cbec622bdea44ae6",
+      "linked": false
+    },
+    {
+      "object": "lgammaq_product.o",
+      "source": "math/lgammaq_product.c",
+      "sha256": "a257aaf1b3da7579009807e0e41fe32b5ccd09584f324605cdf05c3523d99f24",
+      "linked": false
+    },
+    {
+      "object": "tanq_kernel.o",
+      "source": "math/tanq_kernel.c",
+      "sha256": "6de9a647ca1090b356432236d13ffcdf3d882a9cc3ba7b1f478f4ad4dd930b69",
+      "linked": false
+    },
+    {
+      "object": "tgammaq_product.o",
+      "source": "math/tgammaq_product.c",
+      "sha256": "7f49785c463100464c02eaa426183eb8db31f976cd3062772a166f21c356ac57",
+      "linked": false
+    },
+    {
+      "object": "casinhq_kernel.o",
+      "source": "math/casinhq_kernel.c",
+      "sha256": "01808fa52f0c75892209d7810c408d1b927aadaf48fe9b9cef1e2314ae1d456f",
+      "linked": false
+    },
+    {
+      "object": "cacoshq.o",
+      "source": "math/cacoshq.c",
+      "sha256": "d1c1e0395f38d0425753c5583b335720f4ef39239cdc2e7c0fb94012b12f7c78",
+      "linked": false
+    },
+    {
+      "object": "cacosq.o",
+      "source": "math/cacosq.c",
+      "sha256": "0efc0aa52b6736b0c5c9e2f2c691a3c6581187e1d1b14fc74c72006d421af50d",
+      "linked": false
+    },
+    {
+      "object": "casinhq.o",
+      "source": "math/casinhq.c",
+      "sha256": "bccd7def845909be7d9f0adbb166c371f493de102c15f4eb93c2e01d694e4d7e",
+      "linked": false
+    },
+    {
+      "object": "casinq.o",
+      "source": "math/casinq.c",
+      "sha256": "798256b927370308165fdaa07cd5ec0ff763f8a064932b8f5c0c2a48533d374e",
+      "linked": false
+    },
+    {
+      "object": "catanhq.o",
+      "source": "math/catanhq.c",
+      "sha256": "967f1fd826c945cd7dbe4f1b5f569e67581254ab3bdaab1883eb103377b31eb2",
+      "linked": false
+    },
+    {
+      "object": "catanq.o",
+      "source": "math/catanq.c",
+      "sha256": "0d915431e382c9839f2584ffa2b8c1b456e5a818f740ad82ceccd6f356cd4acb",
+      "linked": false
+    },
+    {
+      "object": "cimagq.o",
+      "source": "math/cimagq.c",
+      "sha256": "19b284988927891dfdcf012171ce2d588dcbcd9e3f5209ff52abd34e167b171b",
+      "linked": false
+    },
+    {
+      "object": "conjq.o",
+      "source": "math/conjq.c",
+      "sha256": "1f79911cc705ba05097d9eb7fd14a7dc8fbc7ee68992b92dd031ede9288b2d2e",
+      "linked": false
+    },
+    {
+      "object": "cprojq.o",
+      "source": "math/cprojq.c",
+      "sha256": "a899ffd0f4ac573eb1991192b2121e4d11fdb307555a85ebe1703bb90dfc5707",
+      "linked": false
+    },
+    {
+      "object": "crealq.o",
+      "source": "math/crealq.c",
+      "sha256": "70db5183633ca707523572d72af3e882361421ec10b03eedb84547106894166b",
+      "linked": false
+    },
+    {
+      "object": "fdimq.o",
+      "source": "math/fdimq.c",
+      "sha256": "fae8769724ee273e183ed57e67ea9ca4b8153488647ec024120613343a1040ba",
+      "linked": false
+    },
+    {
+      "object": "fmaxq.o",
+      "source": "math/fmaxq.c",
+      "sha256": "0136e398bee751a508433b66dcc4b58fdb716928df20f966d2d655433789c6b2",
+      "linked": false
+    },
+    {
+      "object": "fminq.o",
+      "source": "math/fminq.c",
+      "sha256": "1cdc2f1480870a2aa628aa1926a12bb90f56b123ebcf24b7fb66665a3111d058",
+      "linked": false
+    },
+    {
+      "object": "ilogbq.o",
+      "source": "math/ilogbq.c",
+      "sha256": "06569dc61ed643d740ad2a7cb33044d9567a877a3c847bbcaacd938795e50d29",
+      "linked": false
+    },
+    {
+      "object": "llrintq.o",
+      "source": "math/llrintq.c",
+      "sha256": "09252e4ad63d09debff940989746b543f25c2e924d2498d11127cfffd2c559bc",
+      "linked": false
+    },
+    {
+      "object": "log2q.o",
+      "source": "math/log2q.c",
+      "sha256": "1ffa99b1ff62f8b3496af30e40eb248a035ef7b0975f1d60ba60982583f5f72e",
+      "linked": false
+    },
+    {
+      "object": "lrintq.o",
+      "source": "math/lrintq.c",
+      "sha256": "363c3cb8871fb10a3a952156e63b2d3cc98aedd1a5f882fd69c41358e03c570e",
+      "linked": false
+    },
+    {
+      "object": "nearbyintq.o",
+      "source": "math/nearbyintq.c",
+      "sha256": "c233b3d1d9a7e0abda5779c6429146ec5d3938bcd50bd269ca62ee69eb093073",
+      "linked": false
+    },
+    {
+      "object": "remquoq.o",
+      "source": "math/remquoq.c",
+      "sha256": "f730c5a59b56184becc3dcf489222502d1dff03f3d1736869e75a0232dc43a80",
+      "linked": false
+    },
+    {
+      "object": "ccoshq.o",
+      "source": "math/ccoshq.c",
+      "sha256": "924bb4554c5256f7374cb10ba942abb2699018590754958716f0e9a174a55b88",
+      "linked": false
+    },
+    {
+      "object": "cexpq.o",
+      "source": "math/cexpq.c",
+      "sha256": "4b369972c8fdfb67d21a1e3a82508df5a07db0874667bbea37411da17f24bf0d",
+      "linked": false
+    },
+    {
+      "object": "clog10q.o",
+      "source": "math/clog10q.c",
+      "sha256": "9ff84306cfd1bedc86f36160c0b60dc43578f413e1e3203773ff17c8182ca014",
+      "linked": false
+    },
+    {
+      "object": "clogq.o",
+      "source": "math/clogq.c",
+      "sha256": "cb6c4792ca309592d60393c0973f72369bfbe057a0e68d5fc85f910e01d57775",
+      "linked": false
+    },
+    {
+      "object": "csinq.o",
+      "source": "math/csinq.c",
+      "sha256": "507e335dad2fa99d098a7f450967c8a21db35acd068163e0b80c7acce1650d6d",
+      "linked": false
+    },
+    {
+      "object": "csinhq.o",
+      "source": "math/csinhq.c",
+      "sha256": "07725dfa4dcf7b2583597ea7adcb53cbf200e0b52709bcc01a28d0989ada1734",
+      "linked": false
+    },
+    {
+      "object": "csqrtq.o",
+      "source": "math/csqrtq.c",
+      "sha256": "9126f460189a771549efed2cb4aae1ce338bfed25bf4340e5e1066393dac6f5d",
+      "linked": false
+    },
+    {
+      "object": "ctanq.o",
+      "source": "math/ctanq.c",
+      "sha256": "a149f1a992db6a951041e59c8421db92d365ea3f339c34ea57165fda006bfb94",
+      "linked": false
+    },
+    {
+      "object": "ctanhq.o",
+      "source": "math/ctanhq.c",
+      "sha256": "15ca31d3affbc19b886d3efec8a02ef9104e909b80e0c0412fe2884558f3deb5",
+      "linked": false
+    },
+    {
+      "object": "addmul_1.o",
+      "source": "printf/addmul_1.c",
+      "sha256": "a7286c97dd91606502e67c8a163f2474d8dc148c1868bf12c1730bddf23ef345",
+      "linked": true
+    },
+    {
+      "object": "add_n.o",
+      "source": "printf/add_n.c",
+      "sha256": "c01255835ff082847fca5e90e5f96aa1208cd1b213f538541165c7a9bfbb1dca",
+      "linked": true
+    },
+    {
+      "object": "cmp.o",
+      "source": "printf/cmp.c",
+      "sha256": "4c371bcbd0e49d9fdf2da34901f4af03d27f76bcb4c5423077d6987c491eb1a0",
+      "linked": true
+    },
+    {
+      "object": "divrem.o",
+      "source": "printf/divrem.c",
+      "sha256": "b1de56883312be18f5bf76263ce7a0f027267138930095c1389c64002ad65c11",
+      "linked": true
+    },
+    {
+      "object": "flt1282mpn.o",
+      "source": "printf/flt1282mpn.c",
+      "sha256": "fd25942b0c9fda8319ba7093426380654644804a0c0bda12f269ff1c7c43c9e2",
+      "linked": true
+    },
+    {
+      "object": "fpioconst.o",
+      "source": "printf/fpioconst.c",
+      "sha256": "440cc9ef317fdb10435c7f114589a0a154699e1e8eacc6aaa59cb4609adb9c9d",
+      "linked": true
+    },
+    {
+      "object": "lshift.o",
+      "source": "printf/lshift.c",
+      "sha256": "e7529ab80aa16338633e8b7caddd1b9e6bcbdfae66bce9a1c180f355a2951f13",
+      "linked": true
+    },
+    {
+      "object": "mul_1.o",
+      "source": "printf/mul_1.c",
+      "sha256": "f669c9190501b967631979a53bff5fb7c4acbc11e5f04b52169bbbd1c4f594dc",
+      "linked": true
+    },
+    {
+      "object": "mul_n.o",
+      "source": "printf/mul_n.c",
+      "sha256": "2b452288bfcaaff1ff66c79a73c113f6b9e1ba9426aa53c6324436a908674f4a",
+      "linked": true
+    },
+    {
+      "object": "mul.o",
+      "source": "printf/mul.c",
+      "sha256": "3164d42628ca0a3c52d7b23176b3d800be11fdc7f380922823c17ddb128e466e",
+      "linked": true
+    },
+    {
+      "object": "printf_fphex.o",
+      "source": "printf/printf_fphex.c",
+      "sha256": "73a68d7023010d5f4066ac77611c0509dc2393ec18ed62e006f717cb4ac5f7a9",
+      "linked": true
+    },
+    {
+      "object": "printf_fp.o",
+      "source": "printf/printf_fp.c",
+      "sha256": "1307815ecde98afe47a57415a19b47ebf450e32b2a0a461a6fd793523ea3df0d",
+      "linked": true
+    },
+    {
+      "object": "quadmath-printf.o",
+      "source": "printf/quadmath-printf.c",
+      "sha256": "f7e135f96c6dfa23fa5ce4dafa5c66ab8f5decd8105869e0d1cd2598649d8784",
+      "linked": true
+    },
+    {
+      "object": "rshift.o",
+      "source": "printf/rshift.c",
+      "sha256": "54415f3382b32c47840130b0b3bf5da00782db2c47f08df315f0c3da739f0b24",
+      "linked": true
+    },
+    {
+      "object": "submul_1.o",
+      "source": "printf/submul_1.c",
+      "sha256": "e92d44206f8f4c5200c90805e904e75aa0154f3ce67cee92956ae3d3db88d780",
+      "linked": true
+    },
+    {
+      "object": "sub_n.o",
+      "source": "printf/sub_n.c",
+      "sha256": "7b06ce03fc7fcb029693726185b3676bc59aa920a746bc5f1a9633dc9257b0ee",
+      "linked": true
+    },
+    {
+      "object": "strtoflt128.o",
+      "source": "strtod/strtoflt128.c",
+      "sha256": "f16ae5bd71254aed80c8f1d401b7139039a70fc1b23fbeef2ac5e695b717e4cd",
+      "linked": false
+    },
+    {
+      "object": "mpn2flt128.o",
+      "source": "strtod/mpn2flt128.c",
+      "sha256": "58807c9fc3a2fc7d5e0af6ddd596ec58b79d0167082d9a766f89a23019c87675",
+      "linked": false
+    },
+    {
+      "object": "tens_in_limb.o",
+      "source": "strtod/tens_in_limb.c",
+      "sha256": "20888e10c1d129d0d60a4b27d32d86736ad0b55f4a15cd4c19bff7f784bd12f8",
+      "linked": false
+    }
+  ],
+  "toolchain": {
+    "archive": "https://github.com/brechtsanders/winlibs_mingw/releases/download/16.2.0posix-23.1.3-14.0.0-ucrt-r3/winlibs-x86_64-posix-seh-gcc-16.2.0-mingw-w64ucrt-14.0.0-r3.7z",
+    "sha256": "db014a73b71907c6c778fd1c938056cddcae9023f89f8dfff7783d9e45baf975",
+    "files": {
+      "bin/ar.exe": "0ebad98097b358e748d63d4f6d5d9bc2cc32e34648920158df76378bc759f322",
+      "bin/as.exe": "893a5ce7dfa429784dfa074e5e708b0b4bf903cace736c7ffce7bf4296b66d54",
+      "bin/gcc.exe": "7e7ed95e0333c76afa593cbb732a4f22c37a9420b091a66b0ebb27077bf3a9b4",
+      "bin/gfortran.exe": "6135e907077c57b087a5768132ffa802e65983013944034b7a1485c828a77305",
+      "bin/ld.exe": "10f5a42bf947f20cd635920f82b8dbd57472b0cfcf9b43b26ce34fec8585311e",
+      "bin/nm.exe": "8caa517c26c786feae41f97b42f9942a25a44d8662feab2c1c5943055f47710c",
+      "bin/objdump.exe": "31e0217183b137c154df9fb87e0a1e18c85cac3d61cc3ca71083ca70d965cc8c",
+      "lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o": "f95a34940efce0955057057aee35084c957523577b584145d833294888b088c4",
+      "lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o": "2d0dae150199b530b6fb1a279074b4a08cc1cff2841f52bf5dfbb41a5398fffd",
+      "lib/gcc/x86_64-w64-mingw32/16.2.0/libgcc.a": "6641a501e266ed812395ff73d0948b34c1862276d9604675dcd01293af97e1c0",
+      "lib/gcc/x86_64-w64-mingw32/16.2.0/libgcc_eh.a": "5bfc914fa2998e40e1c600ac9e189df862ff08b7b5760310e63cb5534d57e4ab",
+      "lib/libgfortran.a": "6818a489876a147eec10d0f06799ce44dfefd17e97ebb1c0f7638c39643fd47d",
+      "lib/libquadmath.a": "6ac153046b97cdf00bf2a77e25bc29bf1630bc12cd398188239bb4e86b0999cf",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/cc1.exe": "f44b800bed609e324ebabe03f3e92ee47be6787ab02340d02a24ca2e4098f012",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe": "e868c086629a01e6d290116f894482bad671efebd453550fbe61a1ae121cee4e",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/f951.exe": "24eb12daee9221d0906128812465acb138bd31d335d69bd8cbf8d92988987232",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/libgcc_s_seh-1.dll": "817eafccbb104d1a14fa9e4b894927514c8c502ee80aa1427f57872e55efdca8",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/libgmp-10.dll": "929d60203b4c4bf9199dfa402263b84a50c076ed731f267d705478d5f1400b2b",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/libiconv-2.dll": "1324b9d8c394b6012c80ec20691eca95b5046c1a06c5bcc7d26966efd9ca2e28",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/libisl-23.dll": "4924212c2997b979d4dffa5fd7e0697f27d0c63dd5c389287a1275ccd765ffcb",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll": "cc1e60922a4efb464f77b169a9b5da73ed746943c10b03e28a8817c60bb3b1b1",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/libmpc-3.dll": "3aa574e7376d1afeaa623cc7bd47fd78c1ee9401ab02da6a4a900fbe7580719b",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/libmpfr-6.dll": "a0c5637182731a81b164eecbe391fcfea8bab41d06380cfc2cf6e167fa396f6a",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/libwinpthread-1.dll": "8a89ca788bee08f5d2ebe8706bd9e0f752aa9ffb4801789641581966a2116e83",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/libzstd.dll": "f010307f121a1f2b83ddd93ea156a618c29ebb88c2d53a2fe3e4886124438f45",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/zlib1.dll": "84bd7628d3c14aea881b7ec2197035b7c0a5f64ad6884e01f8d1fcff0021070f",
+      "version_info.txt": "76b06f500ef7dadd29ff067582914d9c917f8fbbe3d82266b33e0a9cbc3694da",
+      "x86_64-w64-mingw32/bin/as.exe": "893a5ce7dfa429784dfa074e5e708b0b4bf903cace736c7ffce7bf4296b66d54",
+      "x86_64-w64-mingw32/bin/ld.exe": "10f5a42bf947f20cd635920f82b8dbd57472b0cfcf9b43b26ce34fec8585311e",
+      "x86_64-w64-mingw32/lib/crt2.o": "02c1ad7529de04a081d522e002b39a7e1cfdcd60ccfc9a4373c282fa24bb3539",
+      "x86_64-w64-mingw32/lib/default-manifest.o": "58dc10c614af8eb835358f2d09523872b179bcb7f5674a15a16e889aaeb038cd",
+      "x86_64-w64-mingw32/lib/libadvapi32.a": "a44aa68700a52723de4f4a2ba52d5b9be3f8f2909dfab38a6bdc0c17dcba7a04",
+      "x86_64-w64-mingw32/lib/libkernel32.a": "004aa37cd79790b812cc7520e2c0032f4d8adb2c579be5133711e04ef3080356",
+      "x86_64-w64-mingw32/lib/libm.a": "9348f63ccd82e35418fc27afa35b90ba8e1bfb29431b53ec0bbb5da6ba3d9e60",
+      "x86_64-w64-mingw32/lib/libmingw32.a": "177a5ac1e358bc6c11e82096fa7f74edae3f583ea3c7c2feb3615028babdb806",
+      "x86_64-w64-mingw32/lib/libmingwex.a": "7df43256e40cb5546a6b273e92d038f00237d3075624818cfb6de423b48864d6",
+      "x86_64-w64-mingw32/lib/libmsvcrt.a": "b3c63598864580f809dc1cf20564c067f5ee262029b9122ea8538a17d8559499",
+      "x86_64-w64-mingw32/lib/libpthread.a": "2ba744915add8200008969a2ac40ba79da354fb023ec0eec053e0c870b675b0c",
+      "x86_64-w64-mingw32/lib/libshell32.a": "1bd1f0335accd88c91be9959e7637c74f53e18c67d8148343fdfa021db5f624b",
+      "x86_64-w64-mingw32/lib/libuser32.a": "419d10609cbb458515dbd638597043c9923c6a66b0abbe8be1e46fbfc17b9a6e",
+      "bin/strip.exe": "d2b864defa4fc2c8a3982c3356c11b6167b0dd3c403cc474d0d187a3e4d10234"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "checked_at": "2026-12-19T20:01:32.071054+08:00",
+  "webview2": {
+    "url": "https://api.nuget.org/v3-flatcontainer/microsoft.web.webview2/1.0.4402.50/microsoft.web.webview2.1.0.4402.50.nupkg",
+    "sha256": "ce932a5fc2e49a050839434eec3d31f8ff0b7cb8e2ffcc79cb541b256f4b1f2b"
+  },
+  "mol": {
+    "url": "https://registry.npmjs.org/3dmol/-/3dmol-2.5.5.tgz",
+    "sha256": "26d91c5036d4efe78fc032c22cb692fea92bbb3cb1e65d20bf3869673fb3d8f5",
+    "integrity": "sha512-kqNHouGqq3YfW58174tdERvm0XYTmP0tavQKOqIw1ouc2OJ7epkXEFrtEkVXV0clBZT2Ze2xHRC/qxX0u0qCdw==",
+    "registry": "https://registry.npmjs.org/3dmol/2.5.5"
+  }
+}

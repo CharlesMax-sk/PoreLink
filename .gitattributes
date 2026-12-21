@@ -1,0 +1,6 @@
+# Preserve upstream byte hashes and Windows build inputs on every checkout.
+* -text
+*.png binary
+*.dll binary
+*.xz binary
+*.zip binary

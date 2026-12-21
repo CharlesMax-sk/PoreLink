@@ -1,0 +1,469 @@
+{
+  "release": {
+    "HoleVersion": "2.2.005",
+    "HoleDate": "07 August 2016",
+    "HoleBuild": "ApacheLicense",
+    "HoleBuildDetail": "usage subject to Apache License, Version 2.0",
+    "HoleRestrict": "see http://www.apache.org/licenses/LICENSE-2.0"
+  },
+  "inputs": [
+    {
+      "official": "source.apache",
+      "sha256": "ca02b269d89d9dc7cb7f3a2197b422f80d5e68a0ac5598c9e4fbfe7f51052982",
+      "staged": "source.apache"
+    },
+    {
+      "official": "src/addend.f",
+      "sha256": "2dcf00fe77b023cb5019ee1f3e7b667858326f799c13a6e7b25045311454eb70",
+      "staged": "addend.f"
+    },
+    {
+      "official": "src/calper.f",
+      "sha256": "279d37c60bffa9a4774e4dae9ae8f8eff123e5c0901b3ae1e84572e29c8f5cce",
+      "staged": "calper.f"
+    },
+    {
+      "official": "src/cguess.f",
+      "sha256": "b35d4c743c020423b30bea1a98c5d02d764ef989166588120a1193dfe124f4dc",
+      "staged": "cguess.f"
+    },
+    {
+      "official": "src/cirova.f",
+      "sha256": "01a8bd7f41ec5f54a533392b40da86fd4b7eda370be4ca01bbf3aacb34e27e43",
+      "staged": "cirova.f"
+    },
+    {
+      "official": "src/coarea.f",
+      "sha256": "53747f0e4dd18860f243694cfbc7ab546ded759832f22819032be9f19de14468",
+      "staged": "coarea.f"
+    },
+    {
+      "official": "src/concal.f",
+      "sha256": "ca0e9cdf400ecf6ef82e7cc7cc7511b88143b783d0cc34a44824a70094f77d00",
+      "staged": "concal.f"
+    },
+    {
+      "official": "src/freda.f",
+      "sha256": "ad8b56baba732368fdbc30691741346146c4c9607696c212b0f993944f9ca14e",
+      "staged": "freda.f"
+    },
+    {
+      "official": "src/h2dmap.f",
+      "sha256": "d6f0e2f40af51377ee42dcd8272ca316748f0985f6846efd5a0fbe13f61bc262",
+      "staged": "h2dmap.f"
+    },
+    {
+      "official": "src/hcapen.f",
+      "sha256": "0fbfb016033a12ba60682664452bcdde866e9eaeeeefeb92749e5fbe8d864967",
+      "staged": "hcapen.f"
+    },
+    {
+      "official": "src/hcapgr.f",
+      "sha256": "e420d1a839313aaf44522992cbced76ce48b4a46cab7bcb271f2353dd7bb58e6",
+      "staged": "hcapgr.f"
+    },
+    {
+      "official": "src/helefi.f",
+      "sha256": "3d009c126bcb9024be9d90e6287a55d3165964fa11c62f08f6811c049000c65a",
+      "staged": "helefi.f"
+    },
+    {
+      "official": "src/hocapd.f",
+      "sha256": "31d9b6b5ff16d6fd15ed0e66f935afd1fe15fb79ce00ab8ddb209c18deabec44",
+      "staged": "hocapd.f"
+    },
+    {
+      "official": "src/hocapr.f",
+      "sha256": "c903f52e50a64d2833086486e4c7128969cb5f0741146f48f7819c07be43b9ce",
+      "staged": "hocapr.f"
+    },
+    {
+      "official": "src/hodotb.f",
+      "sha256": "7fd151df842aff6c39384c899b1c06c277091560c69308887b84494f5064cdee",
+      "staged": "hodotb.f"
+    },
+    {
+      "official": "src/hodotc.f",
+      "sha256": "f41fa7490469c744796d8079b17eb0748ed3acc5ca1929c32ad21e8f15d672c3",
+      "staged": "hodotc.f"
+    },
+    {
+      "official": "src/hodotu.f",
+      "sha256": "ef4d2acea3a21d6406c3d01249d4faa4ef8e2d773c399eb6c612abd4946e2b23",
+      "staged": "hodotu.f"
+    },
+    {
+      "official": "src/hograp.f",
+      "sha256": "91666226765f679c3a4c3968bef0f598f5e20720def6dd7d8b5b36bb3b3676c7",
+      "staged": "hograp.f"
+    },
+    {
+      "official": "src/holcal.f",
+      "sha256": "9a1f2696dca2a9a2517add69d491fcad226defe878827180cd2973dd5a3e3db2",
+      "staged": "holcal.f"
+    },
+    {
+      "official": "src/holeen.f",
+      "sha256": "def08fb82ffac6f28973c3bbc5273f96556f0097685724568ba826e78cfb5873",
+      "staged": "holeen.f"
+    },
+    {
+      "official": "src/hole.f",
+      "sha256": "5c58a8eb154551b1f8ba46b601a1aa9e5a5496a1f11f5cbd630f9416838c35e8",
+      "staged": "hole.f"
+    },
+    {
+      "official": "src/hollin.f",
+      "sha256": "0fe5babdfbd7ee40be2848a531ff9f4cadc89f9d42bd1a6081decba0e75f4855",
+      "staged": "hollin.f"
+    },
+    {
+      "official": "src/holset.f",
+      "sha256": "298c2595bc25b68784c6153ce729694d0e6a3236cf0c790598afcdfcf39cbf42",
+      "staged": "holset.f"
+    },
+    {
+      "official": "src/homulf.f",
+      "sha256": "568cb7a175e6466b6476944e2e0b647a718ba7972331deaa50811f947df4c8ad",
+      "staged": "homulf.f"
+    },
+    {
+      "official": "src/honewp.f",
+      "sha256": "0058951128737c97280b88f56cff58cdc0f130187354e76dd598bd092e416666",
+      "staged": "honewp.f"
+    },
+    {
+      "official": "src/honewv.f",
+      "sha256": "78e07f77c38169d270c2ca064cc9ba84bcad3feaceca035a0f18fe249d716fcf",
+      "staged": "honewv.f"
+    },
+    {
+      "official": "src/hopegg.f",
+      "sha256": "5a1237c980e60966fa76314d64f46edf143fd0778d3cd88b02c7dd11c25de23a",
+      "staged": "hopegg.f"
+    },
+    {
+      "official": "src/horadr.f",
+      "sha256": "471e5a8a738cc1ca20929dad3b06d2a2e2d88c380fa17ca8c1fbecd38aedb138",
+      "staged": "horadr.f"
+    },
+    {
+      "official": "src/horchr.f",
+      "sha256": "67cd35957793e6cf9d98b07646c64c27aed1f643a48d544aab29d58b17a3a41f",
+      "staged": "horchr.f"
+    },
+    {
+      "official": "src/hosetg.f",
+      "sha256": "39e1cb6432f203a27af6ee58db8e16e9fb8624c8891e41ec90feaa28428cd306",
+      "staged": "hosetg.f"
+    },
+    {
+      "official": "src/hsbxen.f",
+      "sha256": "8ae93de62b2c09f3b42fde2b52bbaa7285110e8a3869e05fbc64395d993af786",
+      "staged": "hsbxen.f"
+    },
+    {
+      "official": "src/hsbxmi.f",
+      "sha256": "2409c82880c9dfe73805ba915c0fc91b9073df1771b6aa29a87fd107c10b6a45",
+      "staged": "hsbxmi.f"
+    },
+    {
+      "official": "src/hsurfp.f",
+      "sha256": "520e84a341482edae308db7a6002ddb8070299dfaaddab43b486e22ba1f4979e",
+      "staged": "hsurfp.f"
+    },
+    {
+      "official": "src/linter.f",
+      "sha256": "0e66777efa0029766a4493ed4f143209ede67b560039b4297186209d6211658d",
+      "staged": "linter.f"
+    },
+    {
+      "official": "src/machine_dep.g77",
+      "sha256": "e793bb78f9241bf02b89b8e4e16a55c274a7980cb9281d359ffc6797db63d165",
+      "staged": "machine_dep.f"
+    },
+    {
+      "official": "src/newop.f",
+      "sha256": "4fd28ce35b1ae3ad6dc067c006927b8bfdafe3f1cde76efc8d17225e90ca0766",
+      "staged": "newop.f"
+    },
+    {
+      "official": "src/peg_writeall_header.f",
+      "sha256": "80b20b17f50d894e9f4b1e1158a882bf8a3820e3c5b5abd87ef13bee6dd6fd6b",
+      "staged": "peg_writeall_header.f"
+    },
+    {
+      "official": "src/ptgen.f",
+      "sha256": "48625106eaac11799f3218a8d8f949b6303351f523a3fa7c4d69f332f179faee",
+      "staged": "ptgen.f"
+    },
+    {
+      "official": "src/ratcal.f",
+      "sha256": "9555373dfb2fb3176c6f32ee3cccd0d00790efbb746bd320d68aae173bb6592f",
+      "staged": "ratcal.f"
+    },
+    {
+      "official": "src/raten.f",
+      "sha256": "d39d55428597313a458d7d55d91fa821660e15b741b4b5f60fb35297b647bb84",
+      "staged": "raten.f"
+    },
+    {
+      "official": "src/ratesc.f",
+      "sha256": "1d2231647426e365c67ca56828c729b7704d7228ffa529ba619f18159b519ac7",
+      "staged": "ratesc.f"
+    },
+    {
+      "official": "src/rcontr.f",
+      "sha256": "8984530993bac7062e04c61e549a23e844430a9dfd3b33b9bb3fd742ce74c181",
+      "staged": "rcontr.f"
+    },
+    {
+      "official": "src/readse.f",
+      "sha256": "9bef98684988016f3a9461c3e73de530c7890e528ad29353a56338c15d53d5d0",
+      "staged": "readse.f"
+    },
+    {
+      "official": "src/sbdclo.f",
+      "sha256": "34c75e993951d35cf172a1f4d8582ec011968aaca8f0941b6d955aa2c408b3b3",
+      "staged": "sbdclo.f"
+    },
+    {
+      "official": "src/sbgen.f",
+      "sha256": "71637ad60e47c59ce3fec8e187ffddf0e6fe4215cf53fcd352dc9031223eaa2e",
+      "staged": "sbgen.f"
+    },
+    {
+      "official": "src/sbgrow.f",
+      "sha256": "d08e3e64ff20efe64bd454c5f67ed1497aa0352750e5e7541053992e2e937ecd",
+      "staged": "sbgrow.f"
+    },
+    {
+      "official": "src/tsatr.f",
+      "sha256": "96ed23294b1bc460917a94fa05701d18e00c3dd89090f81ff9842da048c2ffac",
+      "staged": "tsatr.f"
+    },
+    {
+      "official": "src/tsradr.f",
+      "sha256": "ffffe8094091d5db130f7202b520336c502c16ebc1c4d800a40933a7ad5ee5d0",
+      "staged": "tsradr.f"
+    },
+    {
+      "official": "src/ut_strings.f",
+      "sha256": "0bd0244a0544c9dbf4c93f58842229126417d14e6e8b153ca6d4723d8896140c",
+      "staged": "ut_strings.f"
+    },
+    {
+      "official": "src/ut_vector.f",
+      "sha256": "6b14c2222ce6a2477a49cb73e03d88a3d0fc22925089c25c6aa0ddebeafb61a2",
+      "staged": "ut_vector.f"
+    },
+    {
+      "official": "src/wmolqp.f",
+      "sha256": "6e3c5227437cb97614756b87139581ebe0ee0abd5ebef88337b93b2925671aac",
+      "staged": "wmolqp.f"
+    },
+    {
+      "official": "src/wpdbsp.f",
+      "sha256": "fad37afcec4b44b254485faec546de861edbcc83a36a5d2bc288d8ec0185e2c9",
+      "staged": "wpdbsp.f"
+    },
+    {
+      "official": "src/makver.f",
+      "sha256": "c1789cce27fd6470cc674e2a22614a8ff43f5ba125ce28be7944b567741b8778",
+      "staged": "makver.f"
+    },
+    {
+      "official": "src/VTCONTROLINC",
+      "sha256": "79be81b6d672ed703f3f79b279ed2c3959988df5001a4d7d4f349d020d82044b",
+      "staged": "VTCONTROLINC"
+    },
+    {
+      "official": "src/FREDAINC",
+      "sha256": "45b987a64d2d8b96a62337db58fccf8a5208d25bfab9f94c7502df769d2f2e31",
+      "staged": "FREDAINC"
+    },
+    {
+      "added": "engine/win_system.c",
+      "sha256": "6f4c59948aeeb85e37bcda0dbb3b39e7883489dd2d5d36d8e08628ab3eb1ca34",
+      "staged": "win_system.c"
+    },
+    {
+      "added": "engine/makver_system.c",
+      "sha256": "c49c66cea0db5ae68c32b565551435146421c0aeaa3cec01d886e5f8bea7cf19",
+      "staged": "makver_system.c"
+    }
+  ],
+  "objects": {
+    "addend.o": "223e967e5d2b452a98d1e7be9840ce8e4da2d81986e51cfd9cb22f4a74671f6a",
+    "calper.o": "72907562d151858ca0e1c5220021e588bb493ea18b8508aee5836f1c0157e97a",
+    "cguess.o": "96edd5c9ace6cb156ccf638c76752e5096280967e5b40a9e04511fe9c393eedc",
+    "cirova.o": "5b6d65a2395f3182aca56415ae335b215970d00a933a30d032e47ea8d9f4de1b",
+    "coarea.o": "4da443f66f1f7a010b3fc998457b80bc64599fca9a066e4f5e18857ff6ce35cc",
+    "concal.o": "ccc582369198d3f7ac8bd19f23fa67db55cd624bbdabd8390c5f60ef6eeb8a3e",
+    "freda.o": "de5b9f355344b1a126e8fcee9c3a69f810d90b859e1e19c15207dac6876814b4",
+    "h2dmap.o": "80ffcc116497017f6f8b2930c421b99826ef23999ba2925d3cceace7bd2cedc7",
+    "hcapen.o": "4ebaaadcce0f9c514e8575e7c65c6637a9919d512d1074875b526cb63c9da34f",
+    "hcapgr.o": "e1576f661711623d38b2775bff9ec0e0554cbee773558c4114cc983d19396072",
+    "helefi.o": "fe72932603d2410d95b358585a08bd50f08b03777d00b13a8ff791311cf91a13",
+    "hocapd.o": "856b82e8f647207df169f84d20c3e19dcaa88d4f22fc7f71c6e8d70fc0f82e65",
+    "hocapr.o": "a0e801fc79e08bfd8b6ee4ced17b5862aeab114787a4ab81a97d652d22f058dc",
+    "hodotb.o": "9b887b7d081f7c80094bb7eb429366f5970d1fb9f451fd93ad91f2a00a574aee",
+    "hodotc.o": "0892b0e9e2ba1c7a62d6346247dab9df6d88661b5da9f91ee70b8a45e8c509d5",
+    "hodotu.o": "08e5a02ec99b2d0a8bfe78c4e6fa1393c251a23fb62f4de769044d3ddbb3ba9f",
+    "hograp.o": "f5a8c711bf15388876731a9f7afe5898bd48c27af09c19126b55b47730f41466",
+    "holcal.o": "b93229fb2a6b7f0f187c43626946a96007cab26e0c673d4c8321b1f32f5066a7",
+    "holeen.o": "b725374ca83d3016dee1aa54eafda5570fa64d1f5a42a6e4846423ad8967aa1f",
+    "hollin.o": "32c0e227145473b6a96ef90b91c907ef3a60e87a9412e18018d5454c6237d648",
+    "holset.o": "c49e4f7723f92e8ca0b260acb2dfc92533fe509c5af79632c9e655e6e725e06e",
+    "homulf.o": "972fad0a6ab61723296da69bc24c5a0b441e7066b531804a1f5a154eeb507370",
+    "honewp.o": "f74c45eb70e210180a7e89491b2df8ac89b28373d2f9db3633979a98fe7e6aff",
+    "honewv.o": "c4dbb6f171040348135e35aef09669e454b6e7dfadcb17330c07107f9823b065",
+    "hopegg.o": "26e24c5a9e400aa9fa9f63b39ad82fa055231a685cde512bef7e0f35db1ba5cf",
+    "horadr.o": "386364d3001d3e01008aef35dcb5ca4ea5feb92faaa5f16b3fdd005fae2cbd0a",
+    "horchr.o": "1448029e110302b06d54418950a13fb091f8ac5bcee60b2d98a529c343501e54",
+    "hosetg.o": "c5c2bfea08e96c61d6322c49ca80ca558cf2533340ef7603f542ca35e1f4ce2a",
+    "hsbxen.o": "27d8d02dd8c33377927c5e8da4c973277c6722164c6b5ad9b9e5c3dc4c394b40",
+    "hsbxmi.o": "43651ae1ffbd13dfb7fb86561d07e1f855e340893f5aba7406ad1a7a808433a1",
+    "hsurfp.o": "4681b6c2d7f5b7d654a9eb59ac71d90458bd5aac394efcf5385f64d854cf5ed5",
+    "linter.o": "ed9e7d6a56e626baa4e32b229c817994b40a65c5015e31e43fcb7bcc8a20e7cd",
+    "machine_dep.o": "7de457ff88b9adb91513da2cebb42dde56f6e570e5868cf479ffaa08379b5332",
+    "newop.o": "647227e9f3556e6a64fe2b6ab80ee8785a88592a2670cbe194c7e293482373e4",
+    "peg_writeall_header.o": "807392b789e2ac2df74e44afd3b172108d43c1a859cc7109919db757e30e8b8e",
+    "ptgen.o": "2ba46353f394191da61960cda5c4e31da4cf16c28c63673e44d6f1297a06b33d",
+    "ratcal.o": "6851a1fc4980e7bfdd9e5c5467b80aa9847a2b77026cb274ff30df94ae1f4935",
+    "raten.o": "5dfa8b899de3facea9e78e5301acdc547d4f02acfab7d4e8fb44a437dcb70766",
+    "ratesc.o": "a12b25caab2f04eab80425df922321dae696cd7c3278345f0dd241cde0c17529",
+    "rcontr.o": "9c1c4e06eeb4d62b7ab8d47ba48d4f12582761a93e8db8c99f0403eb3f6a43d3",
+    "readse.o": "07e2c32c85cac08f7641ef75621ba0eac1349c72b53860169085396a769a312f",
+    "sbdclo.o": "24b3dc7e0fbc781233eaeefab2afe38e2b7a6aa7e278fad4e30f8eaed39808a4",
+    "sbgen.o": "5114a085182410b9e388092d5264bba2aea78b8d34213c001e7be534c33c478a",
+    "sbgrow.o": "b020b04ec34a9232e58217cc9ae8992b6f6c641552bf86c258884aef550d539e",
+    "tsatr.o": "93da7188e72a30761a9374f18dbd8a5ed1d2ac92918315eab88678d19ad508ee",
+    "tsradr.o": "722199933bd38aca3395b672d72b3a5ff9e7a35307f221ac1cd5ab6b75b35c09",
+    "ut_strings.o": "ef23e88a69f7f995b28b963b8bfc2e36aa49161d3847eba4c46d0996a4a49781",
+    "ut_vector.o": "bef86f49767291fbe171aeaccf7a24c972debe3c24d05a7246aaa5901cf919a3",
+    "wmolqp.o": "ff942e5aef66ac76093b9ea9cee598c695d06ed97c74fd623285206e1de3200a",
+    "wpdbsp.o": "354516339fb4673ee52f109dca3b9abb99817cf16b107928edc9622e7aeb762a",
+    "vertim.o": "9d19cfde856e7ff0d118ec28a5575233d55048821f5d41571cb2fe511099421b",
+    "hole.o": "69ce42921d16a24abc5c7fc2edcdcda133b4d45a554e0b5396f90b531f8b9a9d",
+    "win_system.o": "a9c780b76a73ff7f1848e5f02442145e543b17f2c11386ca520d55aff420e853"
+  },
+  "linked_from_hole_a": [
+    "addend.o",
+    "calper.o",
+    "cguess.o",
+    "cirova.o",
+    "coarea.o",
+    "concal.o",
+    "freda.o",
+    "h2dmap.o",
+    "hcapen.o",
+    "hcapgr.o",
+    "helefi.o",
+    "hocapd.o",
+    "hocapr.o",
+    "hodotb.o",
+    "hodotc.o",
+    "hodotu.o",
+    "hograp.o",
+    "holcal.o",
+    "holeen.o",
+    "hollin.o",
+    "holset.o",
+    "homulf.o",
+    "honewp.o",
+    "honewv.o",
+    "hopegg.o",
+    "horadr.o",
+    "horchr.o",
+    "hosetg.o",
+    "hsbxen.o",
+    "hsbxmi.o",
+    "hsurfp.o",
+    "linter.o",
+    "machine_dep.o",
+    "newop.o",
+    "peg_writeall_header.o",
+    "ptgen.o",
+    "ratcal.o",
+    "raten.o",
+    "ratesc.o",
+    "rcontr.o",
+    "readse.o",
+    "sbdclo.o",
+    "sbgen.o",
+    "sbgrow.o",
+    "tsatr.o",
+    "tsradr.o",
+    "ut_strings.o",
+    "ut_vector.o",
+    "wmolqp.o",
+    "wpdbsp.o",
+    "vertim.o"
+  ],
+  "generated_vertim_f_sha256": "2a0f3b25115c7e0e2d8acac8d3e8fbf9ef9a0e83585aa2d907a2f21b42df202a",
+  "hole_exe_sha256": "27d59d9c01abf2ab32362bdee7e700783c3a8af9e1e718aea05ea3b2ce497a33",
+  "upstream": {
+    "commit": "ba82cfcea8782ce59f68804ef6914582290a9b30",
+    "source": {
+      "url": "https://codeload.github.com/osmart/hole2/tar.gz/ba82cfcea8782ce59f68804ef6914582290a9b30",
+      "sha256": "b4994f0ba7c0a25378973a71eacdbb508340cc22a2273655e4b2bf350129fb2e"
+    },
+    "linux": {
+      "url": "https://www.holeprogram.org/downloads/2.2.005/hole2-ApacheLicense-2.2.005-Linux-x86_64.tar.gz",
+      "sha256": "eaefdfbf76af5b2723b4e134cc593946f633348c8652cb9c011ec47c8ca6f8f7"
+    }
+  },
+  "toolchain": {
+    "archive": "https://github.com/brechtsanders/winlibs_mingw/releases/download/16.2.0posix-23.1.3-14.0.0-ucrt-r3/winlibs-x86_64-posix-seh-gcc-16.2.0-mingw-w64ucrt-14.0.0-r3.7z",
+    "sha256": "db014a73b71907c6c778fd1c938056cddcae9023f89f8dfff7783d9e45baf975",
+    "files": {
+      "bin/ar.exe": "0ebad98097b358e748d63d4f6d5d9bc2cc32e34648920158df76378bc759f322",
+      "bin/as.exe": "893a5ce7dfa429784dfa074e5e708b0b4bf903cace736c7ffce7bf4296b66d54",
+      "bin/gcc.exe": "7e7ed95e0333c76afa593cbb732a4f22c37a9420b091a66b0ebb27077bf3a9b4",
+      "bin/gfortran.exe": "6135e907077c57b087a5768132ffa802e65983013944034b7a1485c828a77305",
+      "bin/ld.exe": "10f5a42bf947f20cd635920f82b8dbd57472b0cfcf9b43b26ce34fec8585311e",
+      "bin/nm.exe": "8caa517c26c786feae41f97b42f9942a25a44d8662feab2c1c5943055f47710c",
+      "bin/objdump.exe": "31e0217183b137c154df9fb87e0a1e18c85cac3d61cc3ca71083ca70d965cc8c",
+      "lib/gcc/x86_64-w64-mingw32/16.2.0/crtbegin.o": "f95a34940efce0955057057aee35084c957523577b584145d833294888b088c4",
+      "lib/gcc/x86_64-w64-mingw32/16.2.0/crtend.o": "2d0dae150199b530b6fb1a279074b4a08cc1cff2841f52bf5dfbb41a5398fffd",
+      "lib/gcc/x86_64-w64-mingw32/16.2.0/libgcc.a": "6641a501e266ed812395ff73d0948b34c1862276d9604675dcd01293af97e1c0",
+      "lib/gcc/x86_64-w64-mingw32/16.2.0/libgcc_eh.a": "5bfc914fa2998e40e1c600ac9e189df862ff08b7b5760310e63cb5534d57e4ab",
+      "lib/libgfortran.a": "6818a489876a147eec10d0f06799ce44dfefd17e97ebb1c0f7638c39643fd47d",
+      "lib/libquadmath.a": "6ac153046b97cdf00bf2a77e25bc29bf1630bc12cd398188239bb4e86b0999cf",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/cc1.exe": "f44b800bed609e324ebabe03f3e92ee47be6787ab02340d02a24ca2e4098f012",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/collect2.exe": "e868c086629a01e6d290116f894482bad671efebd453550fbe61a1ae121cee4e",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/f951.exe": "24eb12daee9221d0906128812465acb138bd31d335d69bd8cbf8d92988987232",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/libgcc_s_seh-1.dll": "817eafccbb104d1a14fa9e4b894927514c8c502ee80aa1427f57872e55efdca8",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/libgmp-10.dll": "929d60203b4c4bf9199dfa402263b84a50c076ed731f267d705478d5f1400b2b",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/libiconv-2.dll": "1324b9d8c394b6012c80ec20691eca95b5046c1a06c5bcc7d26966efd9ca2e28",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/libisl-23.dll": "4924212c2997b979d4dffa5fd7e0697f27d0c63dd5c389287a1275ccd765ffcb",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/liblto_plugin.dll": "cc1e60922a4efb464f77b169a9b5da73ed746943c10b03e28a8817c60bb3b1b1",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/libmpc-3.dll": "3aa574e7376d1afeaa623cc7bd47fd78c1ee9401ab02da6a4a900fbe7580719b",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/libmpfr-6.dll": "a0c5637182731a81b164eecbe391fcfea8bab41d06380cfc2cf6e167fa396f6a",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/libwinpthread-1.dll": "8a89ca788bee08f5d2ebe8706bd9e0f752aa9ffb4801789641581966a2116e83",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/libzstd.dll": "f010307f121a1f2b83ddd93ea156a618c29ebb88c2d53a2fe3e4886124438f45",
+      "libexec/gcc/x86_64-w64-mingw32/16.2.0/zlib1.dll": "84bd7628d3c14aea881b7ec2197035b7c0a5f64ad6884e01f8d1fcff0021070f",
+      "version_info.txt": "76b06f500ef7dadd29ff067582914d9c917f8fbbe3d82266b33e0a9cbc3694da",
+      "x86_64-w64-mingw32/bin/as.exe": "893a5ce7dfa429784dfa074e5e708b0b4bf903cace736c7ffce7bf4296b66d54",
+      "x86_64-w64-mingw32/bin/ld.exe": "10f5a42bf947f20cd635920f82b8dbd57472b0cfcf9b43b26ce34fec8585311e",
+      "x86_64-w64-mingw32/lib/crt2.o": "02c1ad7529de04a081d522e002b39a7e1cfdcd60ccfc9a4373c282fa24bb3539",
+      "x86_64-w64-mingw32/lib/default-manifest.o": "58dc10c614af8eb835358f2d09523872b179bcb7f5674a15a16e889aaeb038cd",
+      "x86_64-w64-mingw32/lib/libadvapi32.a": "a44aa68700a52723de4f4a2ba52d5b9be3f8f2909dfab38a6bdc0c17dcba7a04",
+      "x86_64-w64-mingw32/lib/libkernel32.a": "004aa37cd79790b812cc7520e2c0032f4d8adb2c579be5133711e04ef3080356",
+      "x86_64-w64-mingw32/lib/libm.a": "9348f63ccd82e35418fc27afa35b90ba8e1bfb29431b53ec0bbb5da6ba3d9e60",
+      "x86_64-w64-mingw32/lib/libmingw32.a": "177a5ac1e358bc6c11e82096fa7f74edae3f583ea3c7c2feb3615028babdb806",
+      "x86_64-w64-mingw32/lib/libmingwex.a": "7df43256e40cb5546a6b273e92d038f00237d3075624818cfb6de423b48864d6",
+      "x86_64-w64-mingw32/lib/libmsvcrt.a": "b3c63598864580f809dc1cf20564c067f5ee262029b9122ea8538a17d8559499",
+      "x86_64-w64-mingw32/lib/libpthread.a": "2ba744915add8200008969a2ac40ba79da354fb023ec0eec053e0c870b675b0c",
+      "x86_64-w64-mingw32/lib/libshell32.a": "1bd1f0335accd88c91be9959e7637c74f53e18c67d8148343fdfa021db5f624b",
+      "x86_64-w64-mingw32/lib/libuser32.a": "419d10609cbb458515dbd638597043c9923c6a66b0abbe8be1e46fbfc17b9a6e"
+    }
+  },
+  "notice_release": {
+    "vertim.f": "f044331f7e28511938cb5da97b5b69c3edaad45a0962fd672adef75af7c97a7b",
+    "vertim.o": "6bd29636a9279f0870faab145470f3a0388586c076bcc9d95aae3b463aaf5d37",
+    "hole.a": "2bd069e9a4ffb85507f954a76733445a7372ae2c7278504fe0e22b01bb5c4a84",
+    "hole.exe": "2c0340bf3ee35f1904b3c3245807e0b24936cc3642cbe2ab9c126b82b3c842cc"
+  }
+}

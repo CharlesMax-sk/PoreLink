@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoreLink 3D</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="viewer.css">
+<script defer src="3Dmol-min.js"></script>
+<script defer src="mesh.js"></script>
+<script defer src="viewer.js"></script>
+</head>
+<body>
+<main>
+ <section id="stage" aria-label="3D">
+  <div id="model"></div>
+  <canvas id="overlay"></canvas>
+  <header>
+   <div class="source">
+    <div id="files" hidden><button id="before">‹</button><span id="where"></span><button id="after">›</button></div>
+    <b id="format"></b><strong id="name"></strong></div>
+   <nav>
+    <span class="duo" role="group" aria-label="Pore">
+     <button id="solid" aria-pressed="false" data-t="球体|Spheres"></button>
+     <button id="wire" aria-pressed="true" data-t="网格|Mesh"></button>
+    </span>
+    <button id="protein" aria-pressed="true" data-t="结构|Structure"></button>
+    <button id="pore" aria-pressed="true" data-t="孔道|Pore"></button>
+    <button id="labels" aria-pressed="true" data-t="标签|Labels"></button>
+   </nav>
+  </header>
+  <footer>
+   <div id="key"><span data-t="窄|Narrow"></span><i></i><span data-t="宽|Wide"></span></div>
+   <div class="views">
+    <button id="fit" data-t="全景|Fit all"></button>
+    <button id="focus" aria-pressed="false" data-t="聚焦选点|Focus"></button>
+   </div>
+  </footer>
+ </section>
+ <aside>
+  <section class="readout">
+   <div class="caption"><span data-t="当前半径|Radius"></span><b id="flag" data-t="最窄处|Minimum"></b></div>
+   <div class="measure"><strong id="radius"></strong> Å</div>
+   <div class="caption"><span data-t="通道坐标|Channel position"></span><b id="position"></b></div>
+   <div class="caption"><span id="kind"></span><b id="counter"></b></div>
+   <button id="minimum"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M10 0v6m0 8v6M0 10h6m8 0h6"/></svg><span data-t="定位最窄处|Bottleneck"></span><b id="minRadius"></b></button>
+  </section>
+  <section id="neighbours">
+   <div class="caption"><h2 data-t="周围残基|Nearby residues"></h2>
+    <button id="atoms" aria-pressed="false" data-t="仅 ATOM|ATOM only"></button></div>
+   <div class="sub" data-t="球心至各残基最近原子中心的距离|Centre to nearest atom of each residue"></div>
+   <div id="list"></div>
+   <p id="noSurface" role="status" hidden data-t="没有可绘制的正半径球。|No positive radii to display."></p>
+   <p id="coarseNote" role="status" hidden data-t="已降低网格密度，曲线数据完整。|Using a coarser mesh. All profile rows are retained."></p>
+   <p id="meshNote" role="status" hidden data-t="当前网格超出绘制范围，已切换为球体。|Mesh unavailable at this scale. Showing spheres."></p>
+   <p id="note"></p>
+  </section>
+ </aside>
+ <section id="chart">
+  <div class="bar">
+   <h2 data-t="孔径曲线|Pore profile"></h2>
+   <span class="sub" data-t="移动预览 · 单击固定 · ← → 逐点查看|Hover to preview · Click to pin · ← → to step"></span>
+   <nav>
+    <button id="prev" aria-label="Previous">&#x2039;</button>
+    <button id="pin" aria-pressed="false"></button>
+    <button id="next" aria-label="Next">&#x203A;</button>
+   </nav>
+  </div>
+  <canvas id="plot" tabindex="0" role="slider" aria-label="Position"></canvas>
+ </section>
+</main>
+</body>
+</html>

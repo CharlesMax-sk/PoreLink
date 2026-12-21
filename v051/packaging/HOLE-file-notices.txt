@@ -1,0 +1,1224 @@
+PoreLink 0.5.1 | HOLE 2.2.005 | Selected original file notices
+The paths and line numbers refer to the unmodified upstream files in the source kit.
+Original spellings and names are retained. The historical statements are reproduced
+for provenance. This record does not resolve the scope of the later Apache grant.
+See also HOLE-origin.txt, HOLE-Apache-2.0.txt, HOLE-inputs.tsv and NOTICE.txt.
+FREDA credits Sam Motherwell and Eleanor Dodson at York. The exact credit is below.
+
+-- src/addend.f (5-23) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Oliver Smart. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Oliver Smart are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 2000 Oliver Smart *
+C *                                                                  *
+C ********************************************************************
+C
+C s/r add end records to spdbsp - needed to prevent dumbbells
+C in graphics calcs
+C
+C Modification history:
+C
+C Date  Author          Modification
+C 01/00 O.S.S.    	First version
+
+-- src/calper.f (3-20) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Oliver Smart. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Oliver Smart are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 2000 Oliver Smart *
+C *                                                                  *
+C ********************************************************************
+C
+C s/r to calculate/mirror 2 vectors normal to channel vector
+C
+C Modification history:
+C
+C Date  Author          Modification
+C 01/00 O.S.S.    	first version
+
+-- src/calper.f (53-54) --
+C work out "East" and "North" vectors perpendicular to cvect
+C this code is adapted from s/r h2dmap  
+
+-- src/cguess.f (5-24) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Oliver Smart. Use,           *
+C * disclosure, reproduction and transfer of this work without the   *
+C * express written consent of Oliver Smart are prohibited. *
+C * This notice must be attached to all copies or extracts of the    *
+C * software.                                                        *
+C *                                                                  *
+C * (c) 200 Oliver Smart                    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 08/00 O.S.S.		First version
+C			This s/r try to guess an initial point
+C			and/or a channel vector for a calculation
+C
+
+-- src/cirova.f (3-13) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+
+-- src/coarea.f (8-26) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Oliver Smart. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Oliver Smart are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 2000 Oliver Smart *
+C *                                                                  *
+C ********************************************************************
+C
+C s/r to perform area calculation for concal - which works out the connolly
+C     type slab from the hole point.
+C
+C possibilies with this routine - graphical output of edges of connolly
+C                               - 2dmap type output
+C
+C Modification history:
+
+-- src/concal.f (11-29) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Oliver Smart. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Oliver Smart are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 2000 Oliver Smart *
+C *                                                                  *
+C ********************************************************************
+C
+C s/r to perform connolly type surface calc within hole
+C
+C Modification history:
+C
+C Date  Author          Modification
+C 01/00 O.S.S.    	CONN option introduced
+C 10/00 O.S.S.		PEG_WRITEALL option added for PEG effect calcs
+
+-- src/concal.f (647-662) --
+CORIGC array check here
+CORIG                   IF (SCONEW+1.GT.SCOMAX) THEN
+CORIG                     WRITE( NOUT, '(A)')
+CORIG     &' ERROR SCOMAX reached in s/r concal',
+CORIG     &' this should not generally happen!',
+CORIG     &' please report to Oliver Smart o.s.smart@bham.ac.uk',
+CORIG     &' with input and output files'
+CORIG                     LERR = .TRUE.
+CORIG                     GOTO 55555
+CORIG                  ENDIF
+CORIGC store the extra point
+CORIG                  SCONEW = SCONEW + 1
+CORIG                  SCOXYZ(1,SCONEW) = TSTXYZ(1)
+CORIG                  SCOXYZ(2,SCONEW) = TSTXYZ(2)
+CORIG                  SCOXYZ(3,SCONEW) = TSTXYZ(3)
+CORIG                  SCORAD(SCONEW) = NEWENG
+
+-- src/freda.f (1-5) --
+C
+C
+C --- FREDA --- ORIGINALLY WRITTEN BY SAM MOTHERWELL
+C MODIFIED OVER THE YEARS BY ELEANOR DODSON YORK
+C
+
+-- src/h2dmap.f (7-26) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1997 Oliver Smart                    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 03/96 O.S. Smart      First version
+C 12/97	O.S.S.		change to call holeen
+C 
+C 20/3/96 Routine to calculate 2D property maps for input to surfer  
+
+-- src/h2dmap.f (301-303) --
+C next section adapted from spike option in hodotc
+C first estimate of when we touch a surface is the radius of 
+C the sphere
+
+-- src/h2dmap.f (527-528) --
+C header write copied from top of this s/r
+C do for all maps - MOUT(2) to MOUT(5)
+
+-- src/hcapen.f (5-25) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1995 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1997 Oliver Smart                    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 05/95	O.S. Smart	Original version
+C 12/97 O.S.S.		modification to call to holeen - will introduce
+C			cutoff procedure here in the end	
+C
+
+-- src/hcapgr.f (9-28) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1995 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 05/95 O.S. Smart      First version
+C 11/95 O.S.S.          conductance calc and SHORTO implemented
+C 06/96 O.S.S.		rationalization and vital stats - conductance
+C			stuff altered to exclude mid-points (j134)
+
+-- src/helefi.f (6-24) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 11/96 O.S. Smart      First version
+C 
+C 5/11/96 Routine to work out the electrostatic potential created along
+C pore centre line by formal charges in the system
+
+-- src/hocapd.f (5-24) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1995 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date  Author          Modification
+C 10/95 O.S. Smart      Original version
+C 07/96 O.S.S.		trap zero distance between centres
+C
+C This s/r is for use with a capsule. Centres CCENT1 and CCENT2
+
+-- src/hocapr.f (5-24) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1995 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date  Author          Modification
+C 10/95 O.S. Smart      Original version
+C
+C This s/r works out the effective radius on a direction
+C of DIREC from the mid-point of a capsule defined by
+
+-- src/hodotb.f (6-25) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1994 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 12/93	O.S. Smart	Original version
+C
+C This s/r contains code to output molecular graphics output
+C (centre line and dot surface) of HOLE's result.  
+
+-- src/hodotc.f (7-26) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1995 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 08/95	O.S. Smart	Original version
+C
+C This s/r contains code to output molecular graphics output
+C (centre line and dot surface) of HOLE's result.
+
+-- src/hodotu.f (5-24) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1994 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 12/93	O.S. Smart	Original version
+C
+C This s/r contains code to output molecular graphics output
+C (centre line and dot surface) of HOLE's result.  
+
+-- src/hograp.f (9-29) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1994 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1997 Oliver Smart                    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 07/94 O.S. Smart      First version
+C 11/95 O.S.S.		conductance calc and SHORTO implemented
+C 09/96 O.S.S.		Format of output radically changed
+C			conductance calc removed (use CAPSULE only)
+
+-- src/holcal.f (12-33) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1995 Oliver Smart & Birkbeck College,                        *
+C * All rights reserved                                              *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1997 Oliver Smart                    *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date  Author          Modification
+C 11/95 O.S. Smart      Original version
+C 15/11/95 split off HOLE calculation into seperate s/r
+C 10/97 O.S. Smart      CAPSULE WARNING changed to include 'plain english'
+C 12/97 O.S.S.		cut off lists introduced to speed calculations
+C			change here is vble cutsize
+
+-- src/holeen.f (5-25) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1993 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1997 Oliver Smart                    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 12/93	O.S. Smart	Original public release in HOLE suite beta1.0
+C 06/94 O.S. Smart	modified to speed up the procedure by
+C                       avoiding unnecessary sqrt's
+C 12/97 O.S.S.		Cutoff procedure to further speed calculation
+
+-- src/hole.f (3-17) --
+C Copyright 1993, 1996 Oliver Smart
+C           1997 Oliver Smart
+C           2016 Oliver Smart
+C
+C Licensed under the Apache License, Version 2.0 (the "License");
+C you may not use this file except in compliance with the License.
+C You may obtain a copy of the License at
+C
+C http://www.apache.org/licenses/LICENSE-2.0
+C
+C Unless required by applicable law or agreed to in writing, software
+C distributed under the License is distributed on an "AS IS" BASIS,
+C WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+C See the License for the specific language governing permissions and
+C limitations under the License.
+
+-- src/hole.f (349-353) --
+     &' Originally written by Oliver Smart at Birkbeck College from '//
+     &                                                 'April 1992.',
+     &' Copyright 1993-2005 Oliver Smart',
+     &' Copyright 2014-2015 SmartSci Limited.',
+     &' Copyright 2016 Oliver Smart.'
+
+-- src/hollin.f (3-16) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C this s/r draws a line from atom iat towards centre
+C distance ATVDW(IAT)
+
+-- src/holset.f (7-28) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1993 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1997 Oliver Smart                    *
+C * (c) 2000 Oliver Smart                    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 12/93	O.S. Smart	Original public release in HOLE suite beta1.0
+C 06/94 O.S. Smart	information about spherebox option added
+C 05/95 O.S. Smart	information about capsule option added
+C 11/95 O.S. Smart	information about MOLQPT, SHORTO, FCHARM added
+
+-- src/homulf.f (4-23) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1995 Oliver Smart & Birkbeck College, 	                     *
+C * All rights reserved                                              *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 11/95	O.S. Smart	Original version
+C 
+C passed variables *************
+
+-- src/honewp.f (3-22) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1994 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date  Author          Modification
+C 05/94 O.S. Smart      Original version
+C
+C This s/r finds a new point NEWCEN on the plane through
+C CURCEN defined by channel vector CVECT with a maximum
+
+-- src/honewv.f (3-22) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1994 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date  Author          Modification
+C 05/94 O.S. Smart      Original version
+C
+C This s/r finds a new long axis vector NEWLVC
+C which must lie in plane defined by CVECT.
+
+-- src/hopegg.f (6-23) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 01/96 O.S. Smart      First version
+C 
+C 10/1/96 add yet another routine for calculate PEG radius type graph
+
+-- src/horadr.f (4-23) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1995 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 11/95	O.S. Smart	First version
+C
+C
+C This s/r reads deals with opening radius file reading
+
+-- src/horadr.f (75-76) --
+C the reading of radius file and pdb file copied from
+C program TooShort
+
+-- src/horchr.f (5-24) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1995 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date  Author          Modification
+C 11/95 O.S. Smart      First version
+C
+C This s/r opens a binary CHARMm dynamics file (.dcd),
+C it then reads in the coordinates of the molecule
+
+-- src/horchr.f (133-137) --
+C next section of code adapted from s/r ssrchr
+C (part of series by o.s..s)
+C for format of charmm binary files see hyd_doc:dataform.doc
+C read hdr (not used) and icntrl(1 to 20)
+C only icntrl(9) is used the no. of fixed atoms
+
+-- src/horchr.f (271-289) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1995 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date  Author          Modification
+C 11/95 O.S. Smart      First version
+C
+C This function reads in a new position from charmm binary
+C dynamics file open on unit scharm. Returns true if position
+
+-- src/hosetg.f (6-25) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1995 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date  Author          Modification
+C 11/95 O.S. Smart      First version
+C 01/00 O.S.		S/r NEWOP introduced
+C
+C This s/r deals with opening the graphics files at the start of
+
+-- src/hsbxen.f (6-25) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1994 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 06/94	O.S. Smart	Original version
+C
+C
+C This s/r finds the spherebox with the largest area normal
+
+-- src/hsbxmi.f (6-25) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1994 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 06/94	O.S. Smart	Original version
+C
+C
+C 21/6/94 - problem when doing spherebox option
+
+-- src/hsurfp.f (7-30) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1997 Oliver Smart                    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 11/96 O.S. Smart      First version
+C 12/97 O.S.S.		cut off lists introduced to speed calculations
+C			change here is vble cutsize
+C 
+C 5/11/96 Routine to calculate property graphs i.e. to find as function of
+C coord along cvect the % of surface closest to an oxygen atom.
+C Adapted from s/r H2DMAP which does a very similar thing - work out
+C 2D property maps.  
+
+-- src/machine_dep.g77 (1-19) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1993 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 12/93	O.S. Smart	Original public release in HOLE suite beta1.0
+C
+C
+C File machine_dep.f contains all machine dependent routines used
+
+-- src/machine_dep.g77 (38-52) --
+C
+C This software is an unpublished work containing confidential and 
+C proprietary information of Imperial College. Use, disclosure,
+C reproduction and transfer of this work without the express
+C written consent of Imperial Collge are prohibited.
+C
+C (c) 1991 Oliver Smart; 
+C	   Imperial College of Science, Technology and Medicine; 
+C          University of London; London, United Kingdom.;
+C          All Rights Reserved.	
+C
+C this s/r updates a file to disk
+C                             NEW VERSION DOES NOT REQUIRE FILENAME
+C it closes the file, opens it once more and then reads the lines
+C until an eof occurs
+
+-- src/machine_dep.g77 (90-103) --
+C
+C This software is an unpublished work containing confidential and 
+C proprietary information of Imperial College. Use, disclosure,
+C reproduction and transfer of this work without the express
+C written consent of Imperial Collge are prohibited.
+C
+C (c) 1991 Oliver Smart; 
+C	   Imperial College of Science, Technology and Medicine; 
+C          University of London; London, United Kingdom.;
+C          All Rights Reserved.	
+C
+C this s/r updates a BINARY file to disk
+C it closes the file, opens it once more and then reads the lines
+C until an eof occurs
+
+-- src/machine_dep.g77 (137-158) --
+C
+C This software is an unpublished work containing confidential and 
+C proprietary information of Imperial College. Use, disclosure,
+C reproduction and transfer of this work without the express
+C written consent of Imperial College are prohibited.
+C
+C (c) 1991 Oliver Smart; 
+C	   Imperial College of Science, Technology and Medicine; 
+C          University of London; London, United Kingdom.;
+C          All Rights Reserved.	
+C (c) 1993 Oliver Smart and Birkbeck College.
+C (c) 1995 Oliver Smart and Birkbeck College.
+C
+C this s/r is designed to be used in an interactive setting
+C to ask user (input stream useri, usually supplied as 5;
+C output stream useri, usually supplied as 6) for a filename.
+C An attempt is then made to open that file to a stream istr.
+C If the flag lold is set true then the file should
+C be opened readonly, otherwise as new.
+C The user can supply a default filename in fname
+C and a default file extension (usually '.abc') in defext.
+C If labort is set true then ctrl_Z will allow the user to abort
+
+-- src/machine_dep.g77 (855-870) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date  Author          Modification
+C 02/96 O.S. Smart      Original version
+
+-- src/newop.f (4-22) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Oliver Smart. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Oliver Smart are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 2000 Oliver Smart *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date  Author          Modification
+C 01/00 O.S. Smart      First version
+C
+C this s/r opens a new file name fname to a stream istr
+C if the file already exists then it is renamed to .old
+
+-- src/peg_writeall_header.f (5-23) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Oliver Smart. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Oliver Smart are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 2000 Oliver Smart *
+C *                                                                  *
+C ********************************************************************
+C
+C s/r to perform connolly type surface calc within hole
+C
+C Modification history:
+C
+C Date  Author          Modification
+C 11/00 O.S.S.		First version
+C
+
+-- src/ptgen.f (3-22) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1993 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 12/93	O.S. Smart	Original public release in HOLE suite beta1.0
+C
+C
+C this s/r generates dots coordinates ptxyz
+
+-- src/ratcal.f (8-27) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Oliver Smart. Use,           *
+C * disclosure, reproduction and transfer of this work without the   *
+C * express written consent of Oliver Smart are prohibited. *
+C * This notice must be attached to all copies or extracts of the    *
+C * software.                                                        *
+C *                                                                  *
+C * (c) 1997 Oliver Smart                    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 12/97	O.S. Smart	Original version.
+C 07/98 O.S.S. 		Add penalty function (l012, vble PENDIS)
+C
+C passed vbles *****************
+
+-- src/raten.f (7-28) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1998 Oliver Smart                    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 05/98 O.S.S.		First version
+C 07/98 O.S.S. 		Add penalty function (l012, vble PENDIS
+C
+C adapted from HOLEEN - instead of returning the largest radius
+C return RATE the third most distant minus the largest - always +VE, zero when
+C have got to locally best squeeze through.
+C uses HOLEEN and some comments maybe the same.
+
+-- src/ratesc.f (8-24) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Oliver Smart. Use,           *
+C * disclosure, reproduction and transfer of this work without the   *
+C * express written consent of Oliver Smart are prohibited. *
+C * This notice must be attached to all copies or extracts of the    *
+C * software.                                                        *
+C *                                                                  *
+C * (c) 1998 Oliver Smart                    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 05/98	O.S. Smart	Original version.
+
+-- src/rcontr.f (8-28) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1993 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1997 Oliver Smart                    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 12/93	O.S. Smart	Original public release in HOLE suite beta1.0
+C 05/94 O.S. Smart      spherebox option flag read (LSPHBX) added
+C 05/95 O.S. Smart	capsule option flag LCAPS read added
+C 11/95 O.S. Smart	LINOFF card changed to LINON
+
+-- src/readse.f (1-11) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+
+-- src/sbdclo.f (5-15) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+
+-- src/sbgen.f (5-15) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+
+-- src/sbgrow.f (5-15) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+
+-- src/tsatr.f (6-25) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1993 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 12/93	O.S. Smart	Original public release in HOLE suite beta1.0
+C 11/95 O.S.S.		Addition of IGNRES string for residue types to be
+C			ignored, OATNO to store original atom numbers
+C 03/96 O.S.S.		Support for proper hydrogen naming vble HTEST
+
+-- src/tsradr.f (4-23) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1993 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 12/93	O.S. Smart	Original public release in HOLE suite beta1.0
+C
+C
+C This s/r reads atomic bond and vdW radius records,
+
+-- src/ut_strings.f (1-21) --
+c ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1993 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1997 Oliver Smart                    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 12/93	O.S. Smart	Original public release in HOLE suite beta1.0
+C 11/95 O.S. Smart	Subroutines SF2 and STRIPS added
+C 11/97 O.S. Smart      PROMPT changed to use vt control codes
+C 11/97 O.S. Smart      and vtclear has been added            
+
+-- src/ut_strings.f (56-59) --
+C this s/r removes comments for imput string
+C start of comment is indicated by '!'
+C also removes tabs - replaces by 6 spaces
+C written by Oliver Smart at Imperial College © 1990
+
+-- src/ut_strings.f (85-96) --
+C
+C This software is an unpublished work containing confidential and 
+C proprietary information of Imperial College. Use, disclosure,
+C reproduction and transfer of this work without the express
+C written consent of Imperial College are prohibited.
+C
+C (c) 1991 Oliver Smart; 
+C	   Imperial College of Science, Technology and Medicine; 
+C          University of London; London, United Kingdom.;
+C          All Rights Reserved.	
+C
+C this fn changes string into lower case characters
+
+-- src/ut_vector.f (1-20) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1993 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 12/93	O.S. Smart	Original public release in HOLE suite beta1.0
+C 05/94 O.S. Smart      s/r MATI22 added
+C
+C
+
+-- src/ut_vector.f (201-202) --
+C this s/r inverts a 2*2 matrix
+C (c) May 1994 Oliver Smart
+
+-- src/wmolqp.f (4-24) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1993,1995 Oliver Smart & Birkbeck College,                   *
+C * All rights reserved                                              *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date  Author          Modification
+C 11/95 O.S. Smart      Original version
+C 01/00 O.S.S.		NEWOP introduced
+C
+C This s/r writes out a binary quanta format plot file of the input
+
+-- src/wpdbsp.f (5-24) --
+C ********************************************************************
+C *                                                                  *
+C * This software is an unpublished work containing confidential and *
+C * proprietary information of Birkbeck College. Use, disclosure,    *
+C * reproduction and transfer of this work without the express       *
+C * written consent of Birkbeck College are prohibited. This notice  *
+C * must be attached to all copies or extracts of the software.      *
+C *                                                                  *
+C * (c) 1993 Oliver Smart & Birkbeck College, All rights reserved    *
+C * (c) 1996 Oliver Smart & Birkbeck College, All rights reserved    *
+C *                                                                  *
+C ********************************************************************
+C
+C Modification history:
+C
+C Date	Author		Modification
+C 10/95	O.S. Smart	Original version.
+C 
+C This s/r splits the writing of the sphere-centre record file
+C which takes a PDB format from the top hole program.
+
+-- src/makver.f (1-16) --
+C Copyright 1996 Oliver Smart & Birkbeck College
+C           1997 Oliver Smart
+C           2014-2015 SmartSci Ltd.
+C           2016 Oliver Smart
+C
+C Licensed under the Apache License, Version 2.0 (the "License");
+C you may not use this file except in compliance with the License.
+C You may obtain a copy of the License at
+C
+C http://www.apache.org/licenses/LICENSE-2.0
+C
+C Unless required by applicable law or agreed to in writing, software
+C distributed under the License is distributed on an "AS IS" BASIS,
+C WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+C See the License for the specific language governing permissions and
+C limitations under the License.

@@ -1,0 +1,14 @@
+# Outputs generated locally by build and validation scripts.
+/build/
+/results/
+**/__pycache__/
+*.pyc
+*.pyo
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+language.txt
+*.user
+*.suo

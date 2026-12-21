@@ -1,0 +1,56 @@
+upstream_path	sha256	staged_name	linked_object_or_role	historical_restriction	named_in_restriction	notice_lines
+source.apache	ca02b269d89d9dc7cb7f3a2197b422f80d5e68a0ac5598c9e4fbfe7f51052982	source.apache	version metadata	no		
+src/addend.f	2dcf00fe77b023cb5019ee1f3e7b667858326f799c13a6e7b25045311454eb70	addend.f	addend.o	yes	Oliver Smart	5-23
+src/calper.f	279d37c60bffa9a4774e4dae9ae8f8eff123e5c0901b3ae1e84572e29c8f5cce	calper.f	calper.o	yes	Oliver Smart	3-20,53-54
+src/cguess.f	b35d4c743c020423b30bea1a98c5d02d764ef989166588120a1193dfe124f4dc	cguess.f	cguess.o	yes	Oliver Smart	5-24
+src/cirova.f	01a8bd7f41ec5f54a533392b40da86fd4b7eda370be4ca01bbf3aacb34e27e43	cirova.f	cirova.o	yes	Birkbeck College	3-13
+src/coarea.f	53747f0e4dd18860f243694cfbc7ab546ded759832f22819032be9f19de14468	coarea.f	coarea.o	yes	Oliver Smart	8-26
+src/concal.f	ca0e9cdf400ecf6ef82e7cc7cc7511b88143b783d0cc34a44824a70094f77d00	concal.f	concal.o	yes	Oliver Smart	11-29,647-662
+src/freda.f	ad8b56baba732368fdbc30691741346146c4c9607696c212b0f993944f9ca14e	freda.f	freda.o	no		1-5
+src/h2dmap.f	d6f0e2f40af51377ee42dcd8272ca316748f0985f6846efd5a0fbe13f61bc262	h2dmap.f	h2dmap.o	yes	Birkbeck College	7-26,301-303,527-528
+src/hcapen.f	0fbfb016033a12ba60682664452bcdde866e9eaeeeefeb92749e5fbe8d864967	hcapen.f	hcapen.o	yes	Birkbeck College	5-25
+src/hcapgr.f	e420d1a839313aaf44522992cbced76ce48b4a46cab7bcb271f2353dd7bb58e6	hcapgr.f	hcapgr.o	yes	Birkbeck College	9-28
+src/helefi.f	3d009c126bcb9024be9d90e6287a55d3165964fa11c62f08f6811c049000c65a	helefi.f	helefi.o	yes	Birkbeck College	6-24
+src/hocapd.f	31d9b6b5ff16d6fd15ed0e66f935afd1fe15fb79ce00ab8ddb209c18deabec44	hocapd.f	hocapd.o	yes	Birkbeck College	5-24
+src/hocapr.f	c903f52e50a64d2833086486e4c7128969cb5f0741146f48f7819c07be43b9ce	hocapr.f	hocapr.o	yes	Birkbeck College	5-24
+src/hodotb.f	7fd151df842aff6c39384c899b1c06c277091560c69308887b84494f5064cdee	hodotb.f	hodotb.o	yes	Birkbeck College	6-25
+src/hodotc.f	f41fa7490469c744796d8079b17eb0748ed3acc5ca1929c32ad21e8f15d672c3	hodotc.f	hodotc.o	yes	Birkbeck College	7-26
+src/hodotu.f	ef4d2acea3a21d6406c3d01249d4faa4ef8e2d773c399eb6c612abd4946e2b23	hodotu.f	hodotu.o	yes	Birkbeck College	5-24
+src/hograp.f	91666226765f679c3a4c3968bef0f598f5e20720def6dd7d8b5b36bb3b3676c7	hograp.f	hograp.o	yes	Birkbeck College	9-29
+src/holcal.f	9a1f2696dca2a9a2517add69d491fcad226defe878827180cd2973dd5a3e3db2	holcal.f	holcal.o	yes	Birkbeck College	12-33
+src/holeen.f	def08fb82ffac6f28973c3bbc5273f96556f0097685724568ba826e78cfb5873	holeen.f	holeen.o	yes	Birkbeck College	5-25
+src/hole.f	5c58a8eb154551b1f8ba46b601a1aa9e5a5496a1f11f5cbd630f9416838c35e8	hole.f	hole.o	no		3-17,349-353
+src/hollin.f	0fe5babdfbd7ee40be2848a531ff9f4cadc89f9d42bd1a6081decba0e75f4855	hollin.f	hollin.o	yes	Birkbeck College	3-16
+src/holset.f	298c2595bc25b68784c6153ce729694d0e6a3236cf0c790598afcdfcf39cbf42	holset.f	holset.o	yes	Birkbeck College	7-28
+src/homulf.f	568cb7a175e6466b6476944e2e0b647a718ba7972331deaa50811f947df4c8ad	homulf.f	homulf.o	yes	Birkbeck College	4-23
+src/honewp.f	0058951128737c97280b88f56cff58cdc0f130187354e76dd598bd092e416666	honewp.f	honewp.o	yes	Birkbeck College	3-22
+src/honewv.f	78e07f77c38169d270c2ca064cc9ba84bcad3feaceca035a0f18fe249d716fcf	honewv.f	honewv.o	yes	Birkbeck College	3-22
+src/hopegg.f	5a1237c980e60966fa76314d64f46edf143fd0778d3cd88b02c7dd11c25de23a	hopegg.f	hopegg.o	yes	Birkbeck College	6-23
+src/horadr.f	471e5a8a738cc1ca20929dad3b06d2a2e2d88c380fa17ca8c1fbecd38aedb138	horadr.f	horadr.o	yes	Birkbeck College	4-23,75-76
+src/horchr.f	67cd35957793e6cf9d98b07646c64c27aed1f643a48d544aab29d58b17a3a41f	horchr.f	horchr.o	yes	Birkbeck College	5-24,133-137,271-289
+src/hosetg.f	39e1cb6432f203a27af6ee58db8e16e9fb8624c8891e41ec90feaa28428cd306	hosetg.f	hosetg.o	yes	Birkbeck College	6-25
+src/hsbxen.f	8ae93de62b2c09f3b42fde2b52bbaa7285110e8a3869e05fbc64395d993af786	hsbxen.f	hsbxen.o	yes	Birkbeck College	6-25
+src/hsbxmi.f	2409c82880c9dfe73805ba915c0fc91b9073df1771b6aa29a87fd107c10b6a45	hsbxmi.f	hsbxmi.o	yes	Birkbeck College	6-25
+src/hsurfp.f	520e84a341482edae308db7a6002ddb8070299dfaaddab43b486e22ba1f4979e	hsurfp.f	hsurfp.o	yes	Birkbeck College	7-30
+src/linter.f	0e66777efa0029766a4493ed4f143209ede67b560039b4297186209d6211658d	linter.f	linter.o	no		
+src/machine_dep.g77	e793bb78f9241bf02b89b8e4e16a55c274a7980cb9281d359ffc6797db63d165	machine_dep.f	machine_dep.o	yes	Birkbeck College, Imperial College	1-19,38-52,90-103,137-158,855-870
+src/newop.f	4fd28ce35b1ae3ad6dc067c006927b8bfdafe3f1cde76efc8d17225e90ca0766	newop.f	newop.o	yes	Oliver Smart	4-22
+src/peg_writeall_header.f	80b20b17f50d894e9f4b1e1158a882bf8a3820e3c5b5abd87ef13bee6dd6fd6b	peg_writeall_header.f	peg_writeall_header.o	yes	Oliver Smart	5-23
+src/ptgen.f	48625106eaac11799f3218a8d8f949b6303351f523a3fa7c4d69f332f179faee	ptgen.f	ptgen.o	yes	Birkbeck College	3-22
+src/ratcal.f	9555373dfb2fb3176c6f32ee3cccd0d00790efbb746bd320d68aae173bb6592f	ratcal.f	ratcal.o	yes	Oliver Smart	8-27
+src/raten.f	d39d55428597313a458d7d55d91fa821660e15b741b4b5f60fb35297b647bb84	raten.f	raten.o	yes	Birkbeck College	7-28
+src/ratesc.f	1d2231647426e365c67ca56828c729b7704d7228ffa529ba619f18159b519ac7	ratesc.f	ratesc.o	yes	Oliver Smart	8-24
+src/rcontr.f	8984530993bac7062e04c61e549a23e844430a9dfd3b33b9bb3fd742ce74c181	rcontr.f	rcontr.o	yes	Birkbeck College	8-28
+src/readse.f	9bef98684988016f3a9461c3e73de530c7890e528ad29353a56338c15d53d5d0	readse.f	readse.o	yes	Birkbeck College	1-11
+src/sbdclo.f	34c75e993951d35cf172a1f4d8582ec011968aaca8f0941b6d955aa2c408b3b3	sbdclo.f	sbdclo.o	yes	Birkbeck College	5-15
+src/sbgen.f	71637ad60e47c59ce3fec8e187ffddf0e6fe4215cf53fcd352dc9031223eaa2e	sbgen.f	sbgen.o	yes	Birkbeck College	5-15
+src/sbgrow.f	d08e3e64ff20efe64bd454c5f67ed1497aa0352750e5e7541053992e2e937ecd	sbgrow.f	sbgrow.o	yes	Birkbeck College	5-15
+src/tsatr.f	96ed23294b1bc460917a94fa05701d18e00c3dd89090f81ff9842da048c2ffac	tsatr.f	tsatr.o	yes	Birkbeck College	6-25
+src/tsradr.f	ffffe8094091d5db130f7202b520336c502c16ebc1c4d800a40933a7ad5ee5d0	tsradr.f	tsradr.o	yes	Birkbeck College	4-23
+src/ut_strings.f	0bd0244a0544c9dbf4c93f58842229126417d14e6e8b153ca6d4723d8896140c	ut_strings.f	ut_strings.o	yes	Birkbeck College, Imperial College	1-21,56-59,85-96
+src/ut_vector.f	6b14c2222ce6a2477a49cb73e03d88a3d0fc22925089c25c6aa0ddebeafb61a2	ut_vector.f	ut_vector.o	yes	Birkbeck College	1-20,201-202
+src/wmolqp.f	6e3c5227437cb97614756b87139581ebe0ee0abd5ebef88337b93b2925671aac	wmolqp.f	wmolqp.o	yes	Birkbeck College	4-24
+src/wpdbsp.f	fad37afcec4b44b254485faec546de861edbcc83a36a5d2bc288d8ec0185e2c9	wpdbsp.f	wpdbsp.o	yes	Birkbeck College	5-24
+src/makver.f	c1789cce27fd6470cc674e2a22614a8ff43f5ba125ce28be7944b567741b8778	makver.f	version generator	no		1-16
+src/VTCONTROLINC	79be81b6d672ed703f3f79b279ed2c3959988df5001a4d7d4f349d020d82044b	VTCONTROLINC	include	no		
+src/FREDAINC	45b987a64d2d8b96a62337db58fccf8a5208d25bfab9f94c7502df769d2f2e31	FREDAINC	include	no		
