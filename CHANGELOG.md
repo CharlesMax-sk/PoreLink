@@ -4,6 +4,7 @@
 
 This Windows x64 version uses the same HOLE 2.2.005 computation as 0.5.0.
 
+- **Cite** and `--cite` include the PoreLink version DOI, the HOLE references and the source repository. The GitHub button opens the repository in your browser.
 - The generated version display now credits GNU libquadmath and points to its licence. The total number of lines in the banner is unchanged.
 - The archive includes the corresponding library sources, configuration, notices and a tested way to relink the engine with a modified library. Developers can build a separate desktop application for a replacement engine.
 - The standard application continues to verify its engine. The release includes the original file notices and an inventory of the 55 upstream build inputs.

@@ -2,9 +2,9 @@
 
 [English](README.md) · [中文](README.zh-CN.md) · [CITATION.cff](CITATION.cff) · [BibTeX](CITATION.bib) · [RIS](CITATION.ris)
 
-If you use PoreLink, please consider citing the exact application version and the original HOLE work. Cite 3Dmol.js when describing the renderer. Citation is voluntary. You can also select **Cite** in PoreLink or run `PoreLink.exe --cite`.
+If you use PoreLink, please consider citing the exact application version and the original HOLE work. Cite 3Dmol.js when describing the renderer. Citation is voluntary. Select **Cite** in PoreLink or run `PoreLink.exe --cite` to copy the version DOI, both HOLE references and the repository address. **GitHub repository** opens the project in your browser.
 
-欢迎同时引用实际使用的 PoreLink 版本和 HOLE 原作。报告分子渲染方法时可另引 3Dmol.js。引用自愿，可在「引用」窗口或通过命令行复制。
+欢迎同时引用实际使用的 PoreLink 版本和 HOLE 原作。报告分子渲染方法时可另引 3Dmol.js。引用自愿。在「引用」窗口或通过命令行可复制版本 DOI、两篇 HOLE 文献及仓库地址。点击「GitHub 仓库」可在浏览器中打开项目。
 
 ## Application · 应用与工作流程
 

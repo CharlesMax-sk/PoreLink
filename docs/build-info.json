@@ -84,7 +84,7 @@
     "runtime": "licenses/runtime/RELINK.md"
   },
   "app": {
-    "sha256": "bbca0413cc92b71b127043169fdf49097c9392f9eacef110c9de051d4061ca28",
+    "sha256": "37050f9dda2e1ff5d3c337f711efd1fdb993030ae1ad7d2018d5e10bceb02ebc",
     "compiler": "Microsoft C# 14.8.10001.0",
     "compiler_sha256": "eca02e6b15cde93009a59a3d129d5a77fb5008f2e1cf62cf573b6737c747ecc3"
   },

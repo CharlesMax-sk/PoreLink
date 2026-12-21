@@ -22,7 +22,8 @@ For 1GRM the test used ENDRAD 5. For the 1AF6 example supplied with HOLE, CPOINT
 
 - Windows x64, build 26300. The command-line application ran the PDB and mmCIF examples in a Windows AppContainer with zero network capabilities and a system-only executable path. The results folder must allow file creation and replacement. Desktop, rendering and viewer navigation were tested separately on the host.
 - The release passed 40 package checks. The desktop checks included switching languages, viewing a result, changing the selected structure, exporting and returning to the main window. Calculation and saving were also tested with missing WebView2 components.
-- For the underlying 0.5.1 program, additional tests covered 48 format checks, reopening earlier result formats, unavailable WebGL, and geometry checks of 12 meshes with 282,543 vertices. The application, engine, runtime objects and viewer components are byte-identical in the distribution.
+- For the underlying 0.5.1 program, additional tests covered 48 format checks, reopening earlier result formats, unavailable WebGL, and geometry checks of 12 meshes with 282,543 vertices. These tests predate the addition of the version DOI to the Cite window. The engine, runtime objects and viewer components remain byte-identical.
+- Both language settings show the same version DOI, two HOLE references and repository address. After adding the citation details, all 42 cases were repeated against the preceding 0.5.1 build. Each table, plot and HOLE log matched its earlier counterpart byte for byte.
 - The [build](BUILD.md) reproduced the reference engine, then changed only the generated VERTIM object. All 114 libquadmath objects were reproduced. A modified diagnostic library changed one object. The relinked engine and a separate local application used that library in both examples. See [relinking](v051/runtime/RELINK.md).
 
 ## Reading a profile
