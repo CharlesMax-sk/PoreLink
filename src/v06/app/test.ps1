@@ -7,9 +7,10 @@ $project = Split-Path -Parent $versionRoot
 $build = Join-Path $project 'build\v06\app'
 $csc = Join-Path $env:SystemRoot 'Microsoft.NET\Framework64\v4.0.30319\csc.exe'
 . (Join-Path $PSScriptRoot 'sources.ps1')
+# Match PoreLink's Windows subsystem. The console subsystem can prepend a BOM to redirected HOLE input on CP 65001.
 $harness = Join-Path $build 'WorkerChecks.exe'
 $refs = @("/r:$build\Microsoft.Web.WebView2.Core.dll","/r:$build\Microsoft.Web.WebView2.WinForms.dll")
-& $csc @refs /nologo /target:exe /platform:x64 /optimize+ /langversion:5 /codepage:65001 /warn:4 /warnaserror+ "/out:$harness" /main:HoleWindows.WorkerChecks /r:System.dll /r:System.Core.dll /r:System.Drawing.dll /r:System.Windows.Forms.dll /r:System.Web.Extensions.dll $code (Join-Path $build 'Build.cs') (Join-Path $shared 'tests\WorkerChecks.cs')
+& $csc @refs /nologo /target:winexe /platform:x64 /optimize+ /langversion:5 /codepage:65001 /warn:4 /warnaserror+ "/out:$harness" /main:HoleWindows.WorkerChecks /r:System.dll /r:System.Core.dll /r:System.Drawing.dll /r:System.Windows.Forms.dll /r:System.Web.Extensions.dll $code (Join-Path $build 'Build.cs') (Join-Path $shared 'tests\WorkerChecks.cs')
 if ($LASTEXITCODE -ne 0) { throw 'Compilation failed' }
 $exe = Join-Path $build 'PoreLink.exe'
 $vendor = Join-Path $project 'vendor\2.2.005\linux'
@@ -170,7 +171,7 @@ Invoke-RegressionCase 'CLI invalid control cards and unwritable location' {
 }
 foreach ($phase in 'running','postprocessing','source','snapshot') {
     Invoke-RegressionCase "Worker $phase" {
-        & $harness $dir $phase
+        & $harness $dir $phase | Out-Null
         Confirm-Condition ($LASTEXITCODE -eq 0) "Worker check $phase"
     }
 }
