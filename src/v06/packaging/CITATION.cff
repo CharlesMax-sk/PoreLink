@@ -8,6 +8,7 @@ authors:
     affiliation: "Zhejiang University"
     orcid: "https://orcid.org/0000-0002-7214-4084"
 version: "0.6.0"
+doi: "10.5281/zenodo.25518157"
 repository-code: "https://github.com/CharlesMax-sk/PoreLink"
 # Applies to original PoreLink code only.
 license: "Apache-2.0"

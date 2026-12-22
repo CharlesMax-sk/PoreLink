@@ -58,5 +58,6 @@ PoreLink 0.6.0  |  Windows x64  |  powered by HOLE 2.2.005
 PowerShell 命令帮助可运行  & .\PoreLink.exe --help | Out-String
 
 Ma C. PoreLink: Interactive pore analysis and structural visualisation powered by HOLE.
-Version 0.6.0 [computer software]. https://github.com/CharlesMax-sk/PoreLink
+Version 0.6.0 [computer software]. Zenodo. https://doi.org/10.5281/zenodo.25518157
+GitHub    https://github.com/CharlesMax-sk/PoreLink
 使用时请注明版本。欢迎同时引用 HOLE 原作。完整出处见 CITATION.cff。

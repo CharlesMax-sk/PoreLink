@@ -187,7 +187,7 @@ internal static partial class GuiCheck
         var captions = Windows(dialog).Select(Text).ToList();
         Check(captions.Any(t=>t.Contains("Cheng Ma, Zhejiang University")) &&
               captions.Any(t=>t.Contains("PoreLink") && t.Contains("0.6.0") &&
-                  t.Contains("[computer software]") && !t.Contains("10.5281/zenodo.") &&
+                  t.Contains("[computer software]") && t.Contains("https://doi.org/10.5281/zenodo.25518157") && !t.Contains("zenodo.25474633") &&
                   t.Contains("https://github.com/CharlesMax-sk/PoreLink") &&
                   t.Contains("81293-1") && t.Contains("00009-X")) &&
               captions.Contains(en?"GitHub repository":"GitHub 仓库") &&

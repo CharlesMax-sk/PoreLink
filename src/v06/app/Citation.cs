@@ -11,7 +11,7 @@ namespace HoleWindows
         public const string Repository = "https://github.com/CharlesMax-sk/PoreLink";
         public const string Text =
             "Ma C. PoreLink: Interactive pore analysis and structural visualisation powered by HOLE. Version "
-            + Files.Version + " [computer software]. " + Repository + "\r\n\r\n" +
+            + Files.Version + " [computer software]. Zenodo. https://doi.org/10.5281/zenodo.25518157\r\n\r\n" +
             "Smart OS, Goodfellow JM, Wallace BA. The pore dimensions of gramicidin A. " +
             "Biophys J. 1993;65(6):2455–2460. https://doi.org/10.1016/S0006-3495(93)81293-1\r\n\r\n" +
             "Smart OS, Neduvelil JG, Wang X, Wallace BA, Sansom MSP. HOLE: a program for the analysis " +

@@ -2,7 +2,7 @@
 
 **孔道半径分析与结构联动可视化 · powered by HOLE**
 
-[English](README.md) · [下载](https://github.com/CharlesMax-sk/PoreLink/releases) · [中文说明](src/v06/packaging/使用说明.txt) · [构建](BUILD.md) · [验证](VALIDATION.md) · [引用](CITATION.md) · [贡献与归属](CREDITS.md)
+[English](README.md) · [下载](https://github.com/CharlesMax-sk/PoreLink/releases) · [中文说明](src/v06/packaging/使用说明.txt) · [构建](BUILD.md) · [验证](VALIDATION.md) · [引用](CITATION.md) · [版本 DOI · 10.5281/zenodo.25518157](https://doi.org/10.5281/zenodo.25518157) · [贡献与归属](CREDITS.md)
 
 PoreLink 将曲线上的每个点关联到同一次计算的结构、邻近残基和 HOLE 原始日志行。0.6.0 支持在同一张图比较多条孔径曲线，逐条改色，叠加结构与孔道，导出合并图和逐点长表。
 

@@ -8,7 +8,7 @@ If you use PoreLink, please consider citing the exact application version and th
 
 ## Application · 应用与工作流程
 
-Ma C. *PoreLink: Interactive pore analysis and structural visualisation powered by HOLE*. Version 0.6.0 [computer software]. [GitHub](https://github.com/CharlesMax-sk/PoreLink).
+Ma C. *PoreLink: Interactive pore analysis and structural visualisation powered by HOLE*. Version 0.6.0 [computer software]. Zenodo. [https://doi.org/10.5281/zenodo.25518157](https://doi.org/10.5281/zenodo.25518157) · [GitHub](https://github.com/CharlesMax-sk/PoreLink).
 
 Author and maintainer · [Cheng Ma](https://orcid.org/0000-0002-7214-4084), Zhejiang University.
 

@@ -2,7 +2,7 @@
 
 **Interactive pore analysis and structural visualisation powered by HOLE**
 
-[中文](README.zh-CN.md) · [Windows releases](https://github.com/CharlesMax-sk/PoreLink/releases) · [User guide](src/v06/packaging/README-English.txt) · [Build](BUILD.md) · [Verification](VALIDATION.md) · [Cite](CITATION.md) · [Credits](CREDITS.md)
+[中文](README.zh-CN.md) · [Windows releases](https://github.com/CharlesMax-sk/PoreLink/releases) · [User guide](src/v06/packaging/README-English.txt) · [Build](BUILD.md) · [Verification](VALIDATION.md) · [Cite](CITATION.md) · [Version DOI · 10.5281/zenodo.25518157](https://doi.org/10.5281/zenodo.25518157) · [Credits](CREDITS.md)
 
 PoreLink lets you follow a point on a pore radius profile back to the molecular structure, the nearest residues and the line in the HOLE output that produced it. Version 0.6.0 lets you compare profiles from multiple runs, give each series a colour, inspect their structures together and export a combined plot and table.
 

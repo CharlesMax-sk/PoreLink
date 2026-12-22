@@ -139,5 +139,6 @@ for citation information, build-info.json for versions, SHA256SUMS.txt for hashe
 licenses for attribution. In PowerShell, run  & .\PoreLink.exe --en --help | Out-String
 
 Ma C. PoreLink: Interactive pore analysis and structural visualisation powered by HOLE.
-Version 0.6.0 [computer software]. https://github.com/CharlesMax-sk/PoreLink
+Version 0.6.0 [computer software]. Zenodo. https://doi.org/10.5281/zenodo.25518157
+GitHub    https://github.com/CharlesMax-sk/PoreLink
 Please identify the version and consider citing the original HOLE work. See CITATION.cff.
