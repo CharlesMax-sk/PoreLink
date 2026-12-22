@@ -1,0 +1,55 @@
+PoreLink 0.6.0 x64 · 计算程序运行库及重链接说明
+
+engine/hole.exe 使用 HOLE 2.2.005 官方源码，Windows 构建由本项目完成。
+HOLE 的 Apache 2.0 许可见上级目录。此处记录构建该程序所用的第三方库。
+这些材料只用于核查与重链接，运行程序无需解压它们或安装工具链。
+
+1. 构建工具
+
+WinLibs GCC 16.2.0 / MinGW-w64 14.0.0 x86_64 UCRT POSIX SEH r3，
+GNU Binutils 2.47.20260726。工具链独立下载，未附带编译器。
+https://github.com/brechtsanders/winlibs_mingw/releases/download/16.2.0posix-23.1.3-14.0.0-ucrt-r3/winlibs-x86_64-posix-seh-gcc-16.2.0-mingw-w64ucrt-14.0.0-r3.7z
+SHA-256 db014a73b71907c6c778fd1c938056cddcae9023f89f8dfff7783d9e45baf975
+
+2. 许可与出处
+
+每份上游许可文本的原始 URL 和摘要见 sources.json。
+GCC 的 libgfortran、libgcc 和 libgcc_eh 适用条款见 GCC-3.txt 及
+GCC-Runtime-Exception.txt。运行库例外仅适用于带有相应声明的文件。
+MinGW-w64 运行库与启动对象见 COPYING.MinGW-w64-runtime.txt 及同目录声明。
+libpthread.a 的 Winpthreads 与 Lockless 声明见 Winpthreads.txt。
+KERNEL32 及 Universal C Runtime 由 Windows 提供，未随程序分发系统 DLL。
+
+3. GNU libquadmath
+
+引擎静态链接 GCC 16.2.0 随附的 libquadmath，使用了其中的格式化输出等对象。
+许可见 libquadmath-LGPL-2.1.txt。各文件的作者、版权、附加声明和确切条款
+保留在源码内。本包不限制为自用修改和调试这些修改所需的逆向工程。
+libquadmath-16.2.0-source.tar.xz 包含 GNU 发行包的完整 libquadmath 源码
+目录及公共头文件、配置与构建辅助文件。本项目未改动库的实现。WinLibs
+提供了预编译静态库。原始声明摘录见 libquadmath-credits.txt。以下是对应版本的完整 GCC 源码与上游校验清单。
+https://gcc.gnu.org/pub/gcc/releases/gcc-16.2.0/gcc-16.2.0.tar.xz
+https://gcc.gnu.org/pub/gcc/releases/gcc-16.2.0/sha512.sum
+
+4. 自行构建和替换
+
+详见同目录 RELINK.md、runtime-lock.json 和 rebuild_runtime.py。config.h 是本项目
+为复现本平台库而整理的配置。可在空目录重建全部 114 个对象，也可改用自编库。
+库源码完整保留著作权及适用声明。0.5.1 仅改动 HOLE 生成的 VERTIM 显示内容，
+在三行空白处加入运行库版权和许可路径。原有 HOLE 信息与计算行号保持不变。
+随包界面校验原配引擎。如需使用自编引擎，配套源码包内的 src/v06/app/build.ps1
+支持 -LocalEngine 参数，独立生成本地应用。不会覆盖随包应用。
+
+5. 手工重链接
+
+将 hole-relink.zip 解压到独立空目录。内含应用程序可重链接的 hole.o、
+hole.a 和 win_system.o。hole.a 仅含原引擎实际取用的 51 个成员。
+在同一目录用上述工具链的 gfortran.exe 执行
+下列命令。PowerShell 用户请保留双引号。
+
+gfortran.exe -fd-lines-as-comments -fbackslash -std=legacy -static hole.o hole.a win_system.o "-Wl,--wrap=system,--no-insert-timestamp" -o hole.exe
+
+如需改用自行编译的兼容 libquadmath.a，可将其放入子目录 replacement，
+在上述命令的 hole.o 前加入 -L./replacement。保留原版计算程序供比对。
+更换库后生成的文件可独立运行。原界面校验随包引擎的固定 SHA-256。
+上述重链接使用原有库时，已经得到与随包引擎相同的文件。

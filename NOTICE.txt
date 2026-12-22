@@ -1,4 +1,4 @@
-PoreLink 0.5.1  |  powered by HOLE 2.2.005
+PoreLink 0.6.0  |  powered by HOLE 2.2.005
 Independent Windows x64 distribution
 
 Cheng Ma (Zhejiang University) designed the project and analysis workflow
@@ -27,14 +27,14 @@ On 21 December 2026 PoreLink amended the generated VERTIM banner for
 this build to add library credits. It retains the upstream messages.
 See licenses/HOLE-inputs.tsv and licenses/HOLE-file-notices.txt for
 the upstream inventory and historical notices. The source kit retains
-the original texts under vendor/2.2.005 and the extracts under v051/packaging.
+the original texts under src/vendor/2.2.005 and the extracts under src/v051/packaging.
 
 The statically linked GNU libquadmath is supplied under LGPL 2.1 with
 the applicable individual notices, including those of the Free Software
 Foundation and Sun Microsystems. See licenses/runtime/libquadmath-credits.txt
 and RELINK.md. Modification for the user's own use and reverse engineering
 for debugging such modifications are permitted. No additional restrictions
-are imposed by PoreLink. In the source kit see v051/runtime and engine/licenses.
+are imposed by PoreLink. In the source kit see src/v051/runtime and src/engine/licenses.
 
 For the source tree see THIRD_PARTY.md for the corresponding locations.
 The upstream HOLE project publishes 2.2.005 under Apache-2.0. The original

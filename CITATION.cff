@@ -1,14 +1,13 @@
 cff-version: 1.2.0
 type: software
 title: "PoreLink: Interactive pore analysis and structural visualisation powered by HOLE"
-message: "If you use PoreLink in your research, please consider citing this version and Smart, Goodfellow & Wallace (1993), doi:10.1016/S0006-3495(93)81293-1, for HOLE."
+message: "Please consider citing PoreLink 0.6.0 and the original HOLE work by Smart, Goodfellow and Wallace (1993), doi:10.1016/S0006-3495(93)81293-1."
 authors:
   - family-names: "Ma"
     given-names: "Cheng"
     affiliation: "Zhejiang University"
     orcid: "https://orcid.org/0000-0002-7214-4084"
-version: "0.5.1"
-doi: "10.5281/zenodo.25474633"
+version: "0.6.0"
 repository-code: "https://github.com/CharlesMax-sk/PoreLink"
 # Applies to original PoreLink code only.
 license: "Apache-2.0"

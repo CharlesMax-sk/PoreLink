@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PoreLink 3D</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="viewer.css">
+<link rel="stylesheet" href="overlay.css">
+<script defer src="3Dmol-min.js"></script>
+<script defer src="mesh.js"></script>
+<script defer src="overlay.js"></script>
+</head>
+<body>
+<main>
+ <section id="stage" aria-label="3D">
+  <div id="model"></div>
+  <canvas id="overlay"></canvas>
+  <header>
+   <strong data-t="结构叠加|Structure overlay"></strong>
+   <nav>
+    <button id="protein" aria-pressed="true" data-t="结构|Structures"></button>
+    <button id="pore" aria-pressed="true" data-t="孔道网格|Pore mesh"></button>
+    <button id="path" aria-pressed="true" data-t="中心线|Paths"></button>
+   </nav>
+  </header>
+  <footer>
+   <div id="note" data-t="拖动旋转 · 滚轮缩放 · Ctrl 拖动平移|Drag to rotate · Scroll to zoom · Ctrl-drag to pan"></div>
+   <div class="views"><button id="fit" data-t="全景|Fit all"></button></div>
+  </footer>
+ </section>
+ <aside>
+  <section class="readout">
+   <div class="caption"><span data-t="选中点半径|Selected radius"></span><b id="flag" data-t="最窄处|Minimum"></b></div>
+   <div class="measure"><strong id="radius"></strong> Å</div>
+   <div class="caption"><span data-t="孔道坐标|Channel position"></span><b id="position"></b></div>
+   <div id="source"></div>
+   <p data-t="在主窗口沿曲线移动可定位原始点。点击下方名称查看该结构的最窄处。|Move along the main plot to locate a point. Select a name below to see its minimum."></p>
+  </section>
+  <section class="layers">
+   <div class="caption"><h2 data-t="显示结构|Visible layers"></h2><button id="all" data-t="全部显示|Show all"></button></div>
+   <div id="legend"></div>
+   <p id="limit" hidden data-t="部分网格超出显示容量，仅保留对应结构及中心线。|Some meshes exceed display limits. Their structures and paths remain available."></p>
+   <p id="notice" data-t="按输入坐标叠加，未自动对齐。比较前请确认原点和孔道方向一致。|No automatic alignment. Check the origin and pore direction before comparing."></p>
+  </section>
+ </aside>
+</main>
+</body>
+</html>

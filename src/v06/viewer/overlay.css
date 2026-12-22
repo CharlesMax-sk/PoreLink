@@ -1,0 +1,19 @@
+main {grid-template-rows:100%;grid-template-columns:minmax(0,1fr) clamp(264px,27%,340px)}
+aside {grid-row:1;display:flex;flex-direction:column}
+header strong {white-space:nowrap;font-size:16px}
+#note {font-size:12px;color:#d7e9ff}
+#source {border-left:5px solid var(--c);padding-left:9px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-weight:600;margin-top:13px}
+p {font-size:13px;line-height:1.55;color:var(--muted);margin:12px 0 0}
+.layers {padding:18px}
+#legend {margin:12px 0 16px}
+.layer {display:grid;grid-template-columns:28px minmax(0,1fr) auto;align-items:center;gap:2px;padding:9px 0;border-bottom:1px solid #e0e8f7}
+.layer input {width:17px;height:17px;accent-color:var(--c);cursor:pointer}
+.layer button {font-size:13px;padding:5px 8px;border-color:transparent;font-weight:500;color:var(--sea)}
+.layer .name {display:flex;flex-direction:column;align-items:stretch;gap:4px;text-align:left;overflow:hidden;color:inherit}
+.layer .name[aria-current=true] {background:#eef4ff}
+.name b {overflow:hidden;text-overflow:ellipsis;border-left:5px solid var(--c);padding-left:8px}
+.name span {font-size:12px;color:var(--muted)}
+#all {padding:5px 9px;font-size:12px}
+#limit {color:#a84b0a}
+#notice {background:#f1f5fc;border-radius:6px;padding:12px}
+@media(max-width:900px) {header strong {font-size:13px} #stage nav button {padding:5px 8px}}

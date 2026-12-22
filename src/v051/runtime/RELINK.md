@@ -35,17 +35,17 @@ Alternatively, run `python -B $script link C:\work\other --library C:\my-build\l
 
 ## From the matching source kit
 
-The names above refer to the portable ZIP. In a source-only build set `$script` to the full path of `v051\runtime\rebuild_runtime.py`. After running `python -B v051/relink.py`, use the generated object kit for each link step.
+The names above refer to the portable ZIP. In a source-only build, work in src and set `$script` to the full path of `v051\runtime\rebuild_runtime.py`. After running `python -B v051/relink.py`, use the generated object kit for each link step.
 
 ~~~powershell
 $run = (Get-Content .\build\v051\engine.json -Raw | ConvertFrom-Json).run
 python -B $script link $work --archive ".\build\v051\$run\hole-relink.zip"
 ~~~
 
-To use a custom engine with the desktop application, run the following from the extracted source root, with the prerequisites listed in README.md. The reference executable checks the original engine digest. A separate local build pins the replacement digest and writes to a new build\v051\local-* folder. It leaves the reference copy untouched. Keep the licences, notices and replacement source with your copy.
+To use a custom engine with the desktop application, run the following from the src directory, with the prerequisites listed in ../BUILD.md. The reference executable checks the original engine digest. A separate local build pins the replacement digest and writes to a new build\v06\local-* folder. It leaves the reference copy untouched. Keep the licences, notices and replacement source with your copy.
 
 ~~~powershell
-.\v051\app\build.ps1 -LocalEngine "$work\linked\hole.exe"
+.\v06\app\build.ps1 -LocalEngine "$work\linked\hole.exe"
 ~~~
 
 ## 中文速查

@@ -1,10 +1,9 @@
 TY  - COMP
 AU  - Ma, Cheng
 TI  - PoreLink: Interactive pore analysis and structural visualisation powered by HOLE
-ET  - 0.5.1
-DO  - 10.5281/zenodo.25474633
-UR  - https://doi.org/10.5281/zenodo.25474633
-N1  - PoreLink version 0.5.1
+ET  - 0.6.0
+UR  - https://github.com/CharlesMax-sk/PoreLink
+N1  - PoreLink version 0.6.0
 ER  - 
 
 TY  - JOUR

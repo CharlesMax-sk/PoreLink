@@ -1,6 +1,6 @@
 # Components, data and licence scope
 
-[Credits](src/CREDITS.md) · [Notice](NOTICE.txt) · [CycloneDX inventory](src/docs/components.cdx.json) · [Build record](src/docs/build-info.json)
+[Credits](CREDITS.md) · [Notice](NOTICE.txt) · [CycloneDX inventory](docs/components.cdx.json) · [Build record](docs/build-info.json)
 
 The [Apache-2.0 licence](LICENSE.txt) applies to original PoreLink code. Retain the notices and applicable terms of each component when redistributing either archive. Licence identifiers below describe those components within their stated scope. The source inventory records which files this build uses. The CycloneDX file lists the main distributed runtime components. For subcomponents and exceptions, refer to the full bundled notices. The build tools, examples and system prerequisites are described separately below.
 
@@ -15,7 +15,7 @@ The [Apache-2.0 licence](LICENSE.txt) applies to original PoreLink code. Retain 
 
 The HOLE website and the 2.2.005 release describe this version as Apache-2.0. Earlier ownership and use statements in the source remain in place. They name Oliver Smart, Birkbeck College and Imperial College among others. The inventory records the statements as found. PoreLink makes no independent claim about historic transfers of rights. The generated VERTIM display identifies the change to the runtime credits. The numerical source files are preserved.
 
-The portable package includes the complete libquadmath source directory and support files, licence, configuration, build script and relinkable engine objects in **licenses/runtime**. See [runtime details](src/v051/packaging/runtime-notices.txt). Users may modify the work for their own use and reverse engineer it to debug those modifications. [The source kit](BUILD.md) also supports building a desktop application that verifies a replacement engine. The standard executable verifies the matching engine supplied with it.
+The portable package includes the complete libquadmath source directory and support files, licence, configuration, build script and relinkable engine objects in **licenses/runtime**. See [runtime details](src/v06/packaging/runtime-notices.txt). Users may modify the work for their own use and reverse engineer it to debug those modifications. [The source kit](BUILD.md) also supports building a desktop application that verifies a replacement engine. The standard executable verifies the matching engine supplied with it.
 
 ## Interface
 
@@ -30,7 +30,7 @@ The [viewer package metadata](src/v03/vendor/sources.json) includes distribution
 
 - [1GRM](https://www.rcsb.org/structure/1GRM) and [1AF6](https://www.rcsb.org/structure/1AF6) are public PDB entries. Cite the original depositors and the data used for your research. See [RCSB PDB policies](https://www.rcsb.org/pages/policies).
 - The single-model 1GRM PDB, simple.rad, 1AF6 test fixture and historical test output come from the [HOLE reference distribution](src/vendor/2.2.005/linux). The example CIF was converted from that single-model PDB using Gemmi 0.7.5 during preparation. Gemmi is not required by the application. The original atom records through column 66 were used to omit legacy line numbers.
-- The viewer screenshot uses a separate public 1AF6 mmCIF example. For inputs and settings used in the paired regression tests, see [verification](src/VALIDATION.md).
+- The overlay image shows the supplied single-model 1GRM example in PDB and mmCIF formats. See [verification](VALIDATION.md).
 
 ## 中文摘要
 
