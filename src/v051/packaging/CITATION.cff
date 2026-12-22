@@ -1,0 +1,72 @@
+cff-version: 1.2.0
+type: software
+title: "PoreLink: Interactive pore analysis and structural visualisation powered by HOLE"
+message: "If you use PoreLink in your research, please consider citing this version and Smart, Goodfellow & Wallace (1993), doi:10.1016/S0006-3495(93)81293-1, for HOLE."
+authors:
+  - family-names: "Ma"
+    given-names: "Cheng"
+    affiliation: "Zhejiang University"
+    orcid: "https://orcid.org/0000-0002-7214-4084"
+version: "0.5.1"
+doi: "10.5281/zenodo.25474633"
+repository-code: "https://github.com/CharlesMax-sk/PoreLink"
+# Applies to original PoreLink code only.
+license: "Apache-2.0"
+abstract: "An independent Windows application for reviewing HOLE 2.2.005 pore radius profiles alongside the corresponding molecular structures."
+keywords:
+  - ion channels
+  - pore radius
+  - structural biology
+  - molecular visualisation
+references:
+  - type: article
+    title: "The pore dimensions of gramicidin A."
+    authors:
+      - family-names: Smart
+        given-names: O. S.
+      - family-names: Goodfellow
+        given-names: J. M.
+      - family-names: Wallace
+        given-names: B. A.
+    journal: "Biophysical Journal"
+    year: 1993
+    volume: 65
+    issue: 6
+    start: 2455
+    end: 2460
+    doi: "10.1016/S0006-3495(93)81293-1"
+  - type: article
+    title: "HOLE: a program for the analysis of the pore dimensions of ion channel structural models."
+    authors:
+      - family-names: Smart
+        given-names: O. S.
+      - family-names: Neduvelil
+        given-names: J. G.
+      - family-names: Wang
+        given-names: X.
+      - family-names: Wallace
+        given-names: B. A.
+      - family-names: Sansom
+        given-names: M. S. P.
+    journal: "Journal of Molecular Graphics"
+    year: 1996
+    volume: 14
+    issue: 6
+    start: 354
+    end: 360
+    notes: "Additional material on page 376."
+    doi: "10.1016/S0263-7855(97)00009-X"
+  - type: article
+    title: "3Dmol.js: molecular visualization with WebGL"
+    authors:
+      - family-names: Rego
+        given-names: Nicholas
+      - family-names: Koes
+        given-names: David
+    journal: "Bioinformatics"
+    year: 2015
+    volume: 31
+    issue: 8
+    start: 1322
+    end: 1324
+    doi: "10.1093/bioinformatics/btu829"
